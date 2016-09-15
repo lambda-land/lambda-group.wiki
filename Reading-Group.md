@@ -1,14 +1,14 @@
 ## Next and Previous Meetings
 
-### 2016--2017
+### 2016-2017
 
-Sep 21: Plasmeijer et al. "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
+Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
 
-### 2015--2016
+### 2015-2016
 
 TODO?
 
-### 2014--2015
+### 2014-2015
 
 * Summer 2015: Harper, Practical Foundations for Programming Languages, 2015.
 * Jun 6: Kell, "In Search of Types", Onward 2014. (Eric)
