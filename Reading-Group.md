@@ -1,4 +1,4 @@
-## Next and Previous Meetings
+See also: [[Papers to Read]]
 
 ### 2016-2017
 
@@ -38,5 +38,3 @@ TODO?
 * Oct 8: Bogart et al., "Natural Programming Plus", CHI 2012. (Keeley)
 * Oct 1: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. (Sheng) 
 * Sep 24: Hughes, "Why Functional Programming Matters", Computer Journal 1989. (Eric)
-
-## Possible Future Papers
