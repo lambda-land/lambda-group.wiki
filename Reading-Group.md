@@ -6,7 +6,31 @@ Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Langu
 
 ### 2015-2016
 
-TODO?
+* Summer 2016: Nielsen et al., Principles of Program Analysis, 1999.
+* May 25: Mintent, "FRP Explanation Using reactive-banana", Haskell Wiki 2012. (Keeley)
+* May 18: Ager et al., "A Functional Correspondence between Evaluators and Abstract Machines", PPDP 2003. (Chao)
+* May 11: Khanna et al., "A Formal Investigation of Diff3", FSTTCS 2007. (Deepthi)
+* May 4: de Vries et al., "Uniqueness Typing Simplified", IFL 2007. (Mike)
+* Apr 27: Hinze and Paterson, "Finger Tree: A Simple General-Purpose Data Structure", JFP 2006. (Meng)
+* Apr 20: Traver, "On Compiler Error Messages: What They Say and What They Mean", Advances in HCI 2010. (Rick)
+* Apr 13: O'Neill et al., "A New Method for Functional Arrays", JFP 1997. (Karl)
+* Apr 6: Neron et al., "A Theory of Name Resolution", ESOP 2015. (Xiangyu)
+* Mar 30: Rondon et al., "Liquid Types", PLDI 2008. (Spencer)
+* Mar 9: Erdweg et al., "A Co-Textual Formulation of Type Rules and its Application to Incremental Type Checking", OOPSLA 2015. (Xiangyu)
+* Feb 17: Austin et al., "Faceted Execution of Policy-Agnostic Programs", PLAS 2013. (Meng)
+* Feb 3 & 10: Wadler, "A Taste of Linear Logic", Lecture 1993. (Mike & Eric)
+* Jan 27: Christiansen, "Dependent Type Providers", WGP 2013. (Deepthi)
+* Jan 20: Christiansen, "Type-Directed Elaboration of Quasiquotations: A High-Level Syntax for Low-Level Reflection", IFL 2014. (Keeley)
+* Jan 13: Brady, "Idris, A General-Purpose Dependently Typed Programming Language: Design and Implementation", JFP 2013. (Spencer)
+* Jan 6: Minamide, "A Functional Representation of Data Structures with a Hole", POPL 1998. (Karl)
+* Dec 16: Wadler and Blott, "How to make ad-hoc polymorphism less ad hoc", POPL 1989. (Mike)
+* Dec 2: Bird and Hinze, "Functional Pearl: Trouble Shared is Trouble Halved", Haskell 2003. (Deepthi)
+* Nov 25: Peyton Jones, "How to Write a Great Research Paper", Lecture 2012. (Eric)
+* Nov 18: Gaster and Jones, "A Polymorphic Type System for Extensible Records and Variants", Tech Report 1996. (Keeley)
+* Nov 4: Bauer and Pretnar, "Programming with Algebraic Effects and Handlers", JLAMP 2012. (Meng)
+* Oct 12: Odersky et al., "Generics of a Higher Kind", OOPSLA 2008. (Spencer)
+* Oct 7: Hu et al., "How Functional Programming Mattered", National Science Review 2015. (Xiangyu)
+* Sep 30: Hughes, "Why Functional Programming Matters", Computer Journal 1989. (Chao)
 
 ### 2014-2015
 
