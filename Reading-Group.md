@@ -2,7 +2,8 @@ See also: [[Papers to Read]]
 
 ### 2016-2017
 
-Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
+* Sep 28: [Hoare, C. A. R. (1969). An axiomatic basis for computer programming. Communications of the ACM, 12(10), 576-580.](https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf) (Jeff)
+* Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
 
 ### 2015-2016
 
