@@ -25,11 +25,11 @@ The status updates serve two main roles:
 
 ### Subject
 
-Please make the subject of your status emails `[Status]` followed by the date
+Please make the subject of your status emails `[StatusUpdate]` followed by the date
 in YYYY-MM-DD format. I know this sounds pedantic, but my email filters will be
 grateful.
 
-Example subject line: `[Status] 2016-10-05`
+Example subject line: `[StatusUpdate] 2016-10-05`
 
 
 ### Body
