@@ -2,8 +2,21 @@ See also: [[Papers to Read]]
 
 ### 2016-2017
 
-* Sep 28: [Hoare, C. A. R. (1969). An axiomatic basis for computer programming. Communications of the ACM, 12(10), 576-580.](https://www.cs.cmu.edu/~crary/819-f09/Hoare69.pdf) (Jeff)
-* Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
+* Mar 01: Feigenspan et al. Using Background Colors to Support Program Comprehension in Software Product Lines. EASE 2011, 69-74. (Keeley)
+* Feb 22: Chen, et al. Counter-factual typing for debugging type errors. 49(1), ACM, 2014, 583-594. (Alex)
+* Feb 01: Brady, E. Programming and reasoning with algebraic effects and dependent types. 48(9), ACM, 2013, 133-144. 
+* Jan 25: Blumenkrants et al. Narrative algorithm visualization. ACM, 2006, 17-26. (Jeff)
+* Jan 18: Swierstra, W. Data types à la carte. Journal of functional programming, 18(04), 2008, 423-436. (Karl)
+* Nov 30: Gibbons, Jeremy. Origami programming. 2003. (Karl)
+* Nov 23: Fischer et al. A play on regular expressions: functional pearl. ACM, 45(9), 2010, 357-368. (Deepthi)
+* Nov 16: Demaine et al. Retroactive data structures. TALG, 3(2), 2007. (Meng)
+* Nov 09: Kiselyov et al. Lightweight monadic regions. ACM, 44(2), 2008. (Mike)
+* Oct 26: Thielecke, Hayo. An introduction to operational semantics and abstract machines (Principles of Programming Languages Notes). 2012, 16-24. (Alex)
+* Oct 19: Thielecke, Hayo. An introduction to operational semantics and abstract machines (Principles of Programming Languages Notes). 2012, 3-9 and 12-15. (Chao)
+* Oct 12: Milner, Robin. The Polyadic pi-Calculus: A Tutorial. 1991. (Magesh)
+* Oct 05: Clarke et al., Bounded Model Checking Using Satisfiability Solving. 2001. (Xiangyu)
+* Sep 28: Hoare, C. A. R. An axiomatic basis for computer programming. Communications of the ACM, 12(10), 1969, 576-580. (Jeff)
+* Sep 21: Plasmeijer et al.. Task-Oriented Programming in a Pure Functional Language. PPDP 2012. (Keeley)
 
 ### 2015-2016
 
