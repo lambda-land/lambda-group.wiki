@@ -2,6 +2,7 @@ See also: [[Papers to Read]]
 
 ### 2016-2017
 
+* Apr 26: Claessen et al., Guessing Formal Specifications using Testing (Deepthi)
 * Mar 01: Feigenspan et al., "Using Background Colors to Support Program Comprehension in Software Product Lines", EASE 2011. (Keeley)
 * Feb 22: Chen and Erwig, "Counter-factual typing for debugging type errors", 2014. (Magesh)
 * Feb 01: Brady, E., "Programming and reasoning with algebraic effects and dependent types", 2013. (Alex) 
