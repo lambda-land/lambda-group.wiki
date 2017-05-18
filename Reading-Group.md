@@ -2,21 +2,25 @@ See also: [[Papers to Read]]
 
 ### 2016-2017
 
-* Apr 26: Claessen et al., Guessing Formal Specifications using Testing (Deepthi)
-* Mar 01: Feigenspan et al., "Using Background Colors to Support Program Comprehension in Software Product Lines", EASE 2011. (Keeley)
+* May 24: Erwig et al., "An Abstract Representation of Variational Graphs", FOSD 2012. (Meng)
+* May 10: Perera et al., "Functional Programs that Explain their Work", ICFP 2012. (Magesh)
+* Apr 26: Claessen et al., "QuickSpec: Guessing Formal Specifications Using Testing", TAP 2010. (Deepthi)
+* Apr 5: Ko, "If Learning to Code Were Like Learning to Write", 2016. (Keeley)
+* Mar 8: Hinze, "A Simple Implementation Technique for Priority Search Queues", 2001. (Meng)
+* Mar 1: Feigenspan et al., "Using Background Colors to Support Program Comprehension in Software Product Lines", EASE 2011. (Keeley)
 * Feb 22: Chen and Erwig, "Counter-factual typing for debugging type errors", 2014. (Magesh)
-* Feb 01: Brady, E., "Programming and reasoning with algebraic effects and dependent types", 2013. (Alex) 
+* Feb 1: Brady, "Programming and reasoning with algebraic effects and dependent types", 2013. (Alex) 
 * Jan 25: Blumenkrants et al., "Narrative algorithm visualization", 2006. (Jeff)
 * Jan 18: Swierstra, W., "Data types à la carte", JFP 2008. (Karl)
 * Nov 30: Gibbons, Jeremy, "Origami programming", 2003. (Karl)
 * Nov 23: Fischer et al., "A play on regular expressions: functional pearl", 2010. (Deepthi)
 * Nov 16: Demaine et al., "Retroactive data structures", TALG 2007. (Meng)
-* Nov 09: Kiselyov et al., "Lightweight monadic regions", 2008. (Mike)
+* Nov 9: Kiselyov et al., "Lightweight monadic regions", 2008. (Mike)
 * Oct 26: Thielecke, "An introduction to operational semantics and abstract machines (Principles of Programming Languages Notes)", 2012, 16-24. (Alex)
 * Oct 19: Thielecke, "An introduction to operational semantics and abstract machines (Principles of Programming Languages Notes)", 2012, 3-9 and 12-15. (Chao)
 * Oct 12: Milner, "The Polyadic pi-Calculus: A Tutorial", 1991. (Magesh)
-* Oct 05: Clarke et al., "Bounded Model Checking Using Satisfiability Solving", 2001. (Xiangyu)
-* Sep 28: Hoare, C. A. R., "An axiomatic basis for computer programming", 1969. (Jeff)
+* Oct 5: Clarke et al., "Bounded Model Checking Using Satisfiability Solving", 2001. (Xiangyu)
+* Sep 28: Hoare, "An axiomatic basis for computer programming", 1969. (Jeff)
 * Sep 21: Plasmeijer et al., "Task-Oriented Programming in a Pure Functional Language", PPDP 2012. (Keeley)
 
 ### 2015-2016
