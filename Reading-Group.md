@@ -1,5 +1,8 @@
 See also: [[Papers to Read]]
 
+### 2017-2018
+* Oct 1: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Intro: pp 1, 5-6. Section 2: pp 9-12. Section 3 pp 12-17 | (Jeff) 
+
 ### 2016-2017
 
 * May 24: Erwig et al., "An Abstract Representation of Variational Graphs", FOSD 2012. (Meng)
