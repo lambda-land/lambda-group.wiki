@@ -22,3 +22,4 @@ Themes:
  * linear types / resources?
  * effect systems
  * algebraic approaches to FP
+ * Empirical papers
