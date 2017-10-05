@@ -1,7 +1,8 @@
 See also: [[Papers to Read]]
 
 ### 2017-2018
-* Oct 3: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Section 3: pg 14-22. Section 4 | Magesh
+* Oct 11: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Sections 5, 6 | Karl
+* Oct 4: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Section 3: pg 14-22. Section 4 | Magesh
 * Sept 27: Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Intro: pg 1, 5-6. Section 2: pg 9-12. Section 3 pg 12-17 | Jeff
 
 ### 2016-2017
