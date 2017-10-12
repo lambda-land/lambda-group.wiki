@@ -1,22 +1,28 @@
-Functional Programming:
+## Functional Programming:
+
+### Beginning Functional Programming
+ *  
+
+### Advanced Functional Programming
  * Awkward Squad
  * Wadler Type Classes
+ * Wadler The Essence of Functional Programming
  * Scrap Your Boilerplate
- * Why Functional Programming Matters (Revisted?)
+ * Why Functional Programming Matters (Revisited?)
  * Bird sudoku paper?
  * Okasaki papers?
 
-Type systems:
+## Type systems:
  * Theorems for Free
  * Luca Cardelli - Type Systems
 
-Classics:
+## Classics:
  * Hoare
  * Can Programming be Liberated from the von Neumann Style?
 
 Lambda calculus tutorial?
 
-Themes:
+## Themes:
  * functional programming
  * type systems
  * linear types / resources?
