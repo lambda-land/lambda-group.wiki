@@ -1,5 +1,6 @@
 ## Functional Programming:
-
+ * Bird, Functional Algorithm Design
+ * Bird, Algebraic Identities for Program Calculation
 ### Beginning Functional Programming
  *  
 
