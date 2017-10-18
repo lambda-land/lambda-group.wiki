@@ -1,6 +1,7 @@
 ## Functional Programming:
  * Bird, Functional Algorithm Design
  * Bird, Algebraic Identities for Program Calculation
+
 ### Beginning Functional Programming
  *  
 
@@ -12,6 +13,10 @@
  * Why Functional Programming Matters (Revisited?)
  * Bird sudoku paper?
  * Okasaki papers?
+
+### Equational Reasoning
+ * paper on Hlint?
+ * Algebraic Identities for Program Calculation
 
 ## Type systems:
  * Theorems for Free
