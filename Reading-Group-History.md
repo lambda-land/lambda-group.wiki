@@ -1,6 +1,7 @@
 See also: [[Papers to Read]]
 
 ### 2017-2018
+* Nov 1 | Semantics Of Programming Languages (CS3017) Course Notes 2012-2013, Matthew Hennessey | Chapter 1 | Mihai
 * Oct 25 | Philip Wadler and Stephen Blott. 16'th Symposium on Principles of Programming Languages, ACM Press, Austin, Texas, January 1989. | Whole paper, no Appendices | Alex
 * Oct 18 | R. S. Bird, "Algebraic Identities for Program Calculation", The Computer Journal, Volume 32, Issue 2, 1 January 1989 | Whole paper (pgs 122-126) | Deepthi
 * Oct 11 | Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Sections 5, 6 | Karl
