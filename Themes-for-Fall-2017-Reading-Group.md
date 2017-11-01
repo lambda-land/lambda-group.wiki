@@ -25,6 +25,7 @@
 ## Classics:
  * Hoare
  * Can Programming be Liberated from the von Neumann Style?
+ * Liskov on Abstract Data Types
 
 Lambda calculus tutorial?
 
