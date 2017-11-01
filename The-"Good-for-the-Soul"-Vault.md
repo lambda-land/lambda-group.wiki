@@ -4,3 +4,4 @@ Eric and Martin continually drop statements like ""x" is a great exercise", or "
 # Here is a list of such exercises:
 1. Implement Lambda Calculus
 2. Implement your own simply typed lambda calculus, and play with the representation
+3. Convert a big step semantics to a small step semantics and then evaluate different evaluation strategies: Applicative order evaluation vs. normal order evaluation.
