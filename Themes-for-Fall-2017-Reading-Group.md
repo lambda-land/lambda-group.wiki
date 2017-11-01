@@ -28,6 +28,9 @@
 
 Lambda calculus tutorial?
 
+## Logic:
+  * 
+
 ## Themes:
  * functional programming
  * type systems
