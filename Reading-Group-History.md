@@ -1,12 +1,16 @@
 See also: [[Papers to Read]]
 
 ### 2017-2018
-* Nov 1 | Semantics Of Programming Languages (CS3017) Course Notes 2012-2013, Matthew Hennessey | Chapter 1 | Mihai
-* Oct 25 | Philip Wadler and Stephen Blott. 16'th Symposium on Principles of Programming Languages, ACM Press, Austin, Texas, January 1989. | Whole paper, no Appendices | Alex
-* Oct 18 | R. S. Bird, "Algebraic Identities for Program Calculation", The Computer Journal, Volume 32, Issue 2, 1 January 1989 | Whole paper (pgs 122-126) | Deepthi
-* Oct 11 | Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Sections 5, 6 | Karl
-* Oct 4 | Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Section 3: pg 14-22. Section 4 | Magesh
-* Sept 27 | Cardelli, "Type Systems", Handbook of Computer Science and Engineering 1996. | Intro: pg 1, 5-6. Section 2: pg 9-12. Section 3 pg 12-17 | Jeff
+| Date | Title | Journal/Conference | Authors | Selection | Leader |
+| ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Nov 15 | The Linearity Monad | Proceeding Haskell 2017 Proceedings of the 10th ACM SIGPLAN International Symposium on Haskell | Jennifer Paykin and Steve Zdancewic | Whole paper, no Appendices | Mike
+| Nov 8 | Programming With Abstract Data Types |  Proceedings of the ACM SIGPLAN symposium on Very high level languages | Barbara Liskov and Stephen Zilles | Whole paper | Ghadeer
+| Nov 1 | Semantics Of Programming Languages (CS3017) Course Notes 2012-2013 | | Matthew Hennessey | Chapter 1 | Mihai
+| Oct 25 | How to make ad-hoc polymorphism less ad-hoc | 16'th Symposium on Principles of Programming Languages, ACM Press, Austin, Texas, January 1989. | Philip Wadler and Stephen Blott. | Whole paper, no Appendices | Alex
+| Oct 18 | Algebraic Identities for Program Calculation | The Computer Journal, Volume 32, Issue 2, 1 January 1989 | R. S. Bird | Whole paper (pgs 122-126) | Deepthi
+| Oct 11 | Type Systems | Handbook of Computer Science and Engineering 1996. | Cardelli | Sections 5, 6 | Karl
+| Oct 4 | Type Systems | Handbook of Computer Science and Engineering 1996. | Cardelli | Section 3: pg 14-22. Section 4 | Magesh
+| Oct 4 | Type Systems | Handbook of Computer Science and Engineering 1996. | Cardelli | Intro: pg 1, 5-6. Section 2: pg 9-12. Section 3 pg 12-17 | Jeff
 
 ### 2016-2017
 
