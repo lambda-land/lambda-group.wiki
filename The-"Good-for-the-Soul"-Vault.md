@@ -5,3 +5,4 @@ Eric and Martin continually drop statements like ""x" is a great exercise", or "
 1. Implement Lambda Calculus
 2. Implement your own simply typed lambda calculus, and play with the representation
 3. Convert a big step semantics to a small step semantics and then evaluate different evaluation strategies: applicative order evaluation vs. normal order evaluation.
+4. Parse inference rules and add parenthesis. Stretch your muscles by figuring out the scoping and precedence of the operations.
