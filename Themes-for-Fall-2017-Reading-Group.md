@@ -1,7 +1,7 @@
 ## Functional Programming:
  * Bird, Functional Algorithm Design
  * Bird, Algebraic Identities for Program Calculation
- * (Essence of the Iterator Pattern)[https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf]
+ * [Essence of the Iterator Pattern](https://www.cs.ox.ac.uk/jeremy.gibbons/publications/iterator.pdf)
 
 ### Beginning Functional Programming
  *  
