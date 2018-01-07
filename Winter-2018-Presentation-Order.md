@@ -2,9 +2,9 @@
 2. Karl
 3. Mihai
 4. Alex
-5. Deepthi
-6. Magesh
-7. Minna
-8. Ghadeer
-9. Mike
+5. Magesh
+6. Minna
+7. Ghadeer
+8. Mike
+9. Open
 10. Open
