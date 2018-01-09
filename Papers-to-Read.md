@@ -7,3 +7,6 @@ Links to external lists:
 Specific Papers mentioned in Reading Group
  * This came up in reading group in reference to explaining modules with lambda calculus: 
 [Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+
+Other Papers:
+ * [Linear Types can change the world!](http://www.cs.ioc.ee/ewscs/2010/mycroft/linear-2up.pdf)
