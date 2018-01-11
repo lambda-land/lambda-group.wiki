@@ -5,8 +5,8 @@ This page collects papers that we may want to read in future reading groups.
  * [Another list of PL and logic papers](http://plfmse.cs.illinois.edu/node/21)
 
 ## Specific Papers mentioned in Reading Group
- * This came up in reading group in reference to explaining modules with lambda calculus: 
-[Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+ *  [Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+    - This came up in reading group in reference to explaining modules with lambda calculus
  * [Linear Types can change the world!](http://www.cs.ioc.ee/ewscs/2010/mycroft/linear-2up.pdf)
     - Came up in reading group on Linearity Monad as a suggested introduction to the concept of linear types.
 
