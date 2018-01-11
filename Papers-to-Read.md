@@ -7,6 +7,8 @@ This page collects papers that we may want to read in future reading groups.
 ## Specific Papers mentioned in Reading Group
  * This came up in reading group in reference to explaining modules with lambda calculus: 
 [Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
+ * [Linear Types can change the world!](http://www.cs.ioc.ee/ewscs/2010/mycroft/linear-2up.pdf)
+    - Came up in reading group on Linearity Monad as a suggested introduction to the concept of linear types.
 
 ## Let's see how well you really understand folds:
  * [Bananas and Lenses](http://axiom-wiki.newsynthesis.org/public/refs/Meijer-db-utwente-40501F46.pdf)
@@ -17,7 +19,6 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: This paper describes the third homomorphism theorem for trees and even relates that to Zippers! Speaking of which...
 
 ## Other Papers:
- * [Linear Types can change the world!](http://www.cs.ioc.ee/ewscs/2010/mycroft/linear-2up.pdf)
  * [Theorems For Free](http://delivery.acm.org/10.1145/100000/99404/p347-wadler.pdf?ip=71.237.204.135&id=99404&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2EB0DB106CB80D9271%2E4D4702B0C3E38B35&CFID=849510487&CFTOKEN=53983170&__acm__=1515517042_f603e1c4a3be58f468b697b6d631a4c0)
  * [Theorems For Free For Free](http://homepages.inf.ed.ac.uk/wadler/papers/parablame/parablame.pdf)
  * [Zippers](https://www.st.cs.uni-saarland.de/edu/seminare/2005/advanced-fp/docs/huet-zipper.pdf)
