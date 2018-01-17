@@ -10,7 +10,7 @@ This page collects papers that we may want to read in future reading groups.
  * [Linear Types can change the world!](http://www.cs.ioc.ee/ewscs/2010/mycroft/linear-2up.pdf)
     - Came up in reading group on Linearity Monad as a suggested introduction to the concept of linear types.
  * A Phil Wadler paper on System F
-    - Reason: Eric doesn't know System F
+    - Reason: Eric doesn't know System F (ed: lies!)
 
 ## Let's see how well you really understand folds:
  * [Bananas and Lenses](http://axiom-wiki.newsynthesis.org/public/refs/Meijer-db-utwente-40501F46.pdf)
