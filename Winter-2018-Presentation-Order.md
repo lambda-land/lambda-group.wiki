@@ -16,6 +16,8 @@
 |------|--------|----------|
 | Jan 17 | Jeff | Paper |
 | Jan 24 | Karl | Presentation |
+| Jan 31 | Mihai | Paper |
+| Jan 24 | Karl | Presentation |
 | Jan 31 | Mihai | ?? |
 | Feb 7 | Alex | ?? |
 | Feb 14 | Magesh | ?? |
