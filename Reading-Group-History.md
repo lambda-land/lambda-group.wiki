@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Jan 31 | Dynamic Witnesses for Static Type Errors (or, Ill-Typed Programs Usually Go Wrong) |  |  E. Seidel, R. Jhala, W. Weimer | Whole Paper | Mihai
 | Jan 17 | Propositions as Types | Communications of the ACM, Dec 10 2015 | Philip Wadler | Whole Paper | Jeff
 | Nov 15 | The Linearity Monad | Proceeding Haskell 2017 Proceedings of the 10th ACM SIGPLAN International Symposium on Haskell | Jennifer Paykin and Steve Zdancewic | Whole paper, no Appendices | Mike
 | Nov 8 | Programming With Abstract Data Types |  Proceedings of the ACM SIGPLAN symposium on Very high level languages | Barbara Liskov and Stephen Zilles | Whole paper | Ghadeer
