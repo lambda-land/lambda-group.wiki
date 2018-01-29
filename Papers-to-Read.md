@@ -20,6 +20,10 @@ This page collects papers that we may want to read in future reading groups.
  * [Third Homomorphism Thoerem For Trees](http://www.prg.nii.ac.jp/publications/2009/popl09.pdf)
     - Reason: This paper describes the third homomorphism theorem for trees and even relates that to Zippers! Speaking of which...
 
+## Monads
+ * Free/Freer monad ([Oleg has a paper](http://okmij.org/ftp/Haskell/extensible/) but we might need some simpler background first)
+    - Reason: Understand the free monad design pattern for DSLs, get insight into the relationships between monads, monad transformers, effects, etc.
+
 ## Other Papers:
  * [Theorems For Free](http://delivery.acm.org/10.1145/100000/99404/p347-wadler.pdf?ip=71.237.204.135&id=99404&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2EB0DB106CB80D9271%2E4D4702B0C3E38B35&CFID=849510487&CFTOKEN=53983170&__acm__=1515517042_f603e1c4a3be58f468b697b6d631a4c0)
  * [Theorems For Free For Free](http://homepages.inf.ed.ac.uk/wadler/papers/parablame/parablame.pdf)
