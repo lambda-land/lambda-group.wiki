@@ -17,9 +17,9 @@
 | Jan 17 | Jeff | Paper |
 | Jan 24 | Karl | Presentation |
 | Jan 31 | Mihai | Paper |
-| Feb 7 | Alex | ?? |
-| Feb 14 | Magesh | ?? |
-| Feb 21 | Minna | ?? |
+| Feb 7 | Jeff | Presentation |
+| Feb 14 | Alex | ?? |
+| Feb 21 | Magesh | ?? |
 | Feb 28 | Ghadeer | ?? |
 | March 7 | Mike | ?? |
 | March 14 | ___ | Finals Week |
