@@ -5,8 +5,8 @@
 4. Alex
 5. Magesh
 6. Minna
-7. Ghadeer
-8. Mike
+7. Qiaoran
+8. Ghadeer
 9. Open
 10. Open
 
@@ -20,6 +20,7 @@
 | Feb 7 | Jeff | Presentation |
 | Feb 14 | Alex | ?? |
 | Feb 21 | Magesh | ?? |
-| Feb 28 | Ghadeer | ?? |
-| March 7 | Mike | ?? |
-| March 14 | ___ | Finals Week |
+| Feb 28 | Qiaoran | ?? |
+| March 7 | Ghadeer | ?? |
+| March 14 | ___ | ?? |
+| March 21 | ___ | Finals Week |
