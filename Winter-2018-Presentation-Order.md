@@ -20,7 +20,7 @@
 | Feb 7 | Jeff | Presentation |
 | Feb 14 | Alex | Paper |
 | Feb 21 | Magesh | Paper |
-| Feb 28 | Qiaoran | ?? |
+| Feb 28 | Qiaoran | Paper |
 | March 7 | Ghadeer | ?? |
 | March 14 | ___ | ?? |
 | March 21 | ___ | Finals Week |
