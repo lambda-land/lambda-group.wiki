@@ -18,8 +18,8 @@
 | Jan 24 | Karl | Presentation |
 | Jan 31 | Mihai | Paper |
 | Feb 7 | Jeff | Presentation |
-| Feb 14 | Alex | ?? |
-| Feb 21 | Magesh | ?? |
+| Feb 14 | Alex | Paper |
+| Feb 21 | Magesh | Paper |
 | Feb 28 | Qiaoran | ?? |
 | March 7 | Ghadeer | ?? |
 | March 14 | ___ | ?? |
