@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Mar 7 | An Introduction to Algebraic Effects and Handlers Invited tutorial paper |  | Matija Pretnar | Whole Paper | Ghadeer |
 | Feb 28 | Monadic Parsing in Haskell |  | Graham Hutton, Erik Meijer | Whole Paper | Qiaoran |
 | Feb 21 | Algorithmic Debugging of Real World Haskell Programs: Deriving Dependencies from the Cost Centre Stack | PLDI 15 | Maarten Faddegon, Olaf Chitil | | Magesh |
 | Feb 14 | Multiple Facets for Dynamic Information Flow | | Thomas H. Austin, Cormac Flanagan | Whole Paper | Alex
