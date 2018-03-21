@@ -31,4 +31,6 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: Another classic, should be mandatory reading. This paper describes a functional structure known as a zipper that allows one to move up, down left or right in a tree elegantly and efficiently. Zippers also form the basic tree structure used in the programming language Clojure.
  * [The Marriage of Effects and Monads](http://homepages.inf.ed.ac.uk/wadler/papers/effectstocl/effectstocl.pdf)
     - Reason: This paper is _the_ paper that relates Monads to Effects where they were previously separate lines of research.
+ * [Hoare's hints on programming language design](https://web.eecs.umich.edu/~bchandra/courses/papers/Hoare_Hints.pdf)
+    - Reason: Hoare's always a good read, and this paper details, comments on, and recommends solutions to many problems we still deal with today in PL design.
 
