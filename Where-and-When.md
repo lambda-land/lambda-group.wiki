@@ -2,4 +2,4 @@
 KEC 3057
 
 ## When
-2 - 3 pm Every Wednesday unless otherwise notified.
+11 am - noon Every Wednesday unless otherwise notified.
