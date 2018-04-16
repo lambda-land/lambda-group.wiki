@@ -33,4 +33,6 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: This paper is _the_ paper that relates Monads to Effects where they were previously separate lines of research.
  * [Hoare's hints on programming language design](https://web.eecs.umich.edu/~bchandra/courses/papers/Hoare_Hints.pdf)
     - Reason: Hoare's always a good read, and this paper details, comments on, and recommends solutions to many problems we still deal with today in PL design.
+ * [Notation as a Tool of Thought](http://www.eecg.toronto.edu/~jzhu/csc326/readings/iverson.pdf)
+    - Reason: Seems interesting and is a Turing award speech, although rather long this could fit for a reprieve from more technically minded papers.
 
