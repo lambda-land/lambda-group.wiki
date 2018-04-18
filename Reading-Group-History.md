@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| April 11 | Folding Domain-Specific Languages: Deep and Shallow Embeddings | ICFP '14 | Jeremy Gibbons, Nicolas Wu | Whole Paper | Karl |
 | April 4 | Linear Types can change the world! | IFIP 1990 | Phillip Wadler | Whole Paper | Ghadeer |
 | Mar 7 | An Introduction to Algebraic Effects and Handlers Invited tutorial paper |  | Matija Pretnar | Whole Paper | Ghadeer |
 | Feb 28 | Monadic Parsing in Haskell |  | Graham Hutton, Erik Meijer | Whole Paper | Qiaoran |
