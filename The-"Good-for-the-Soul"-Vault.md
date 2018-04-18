@@ -9,3 +9,4 @@ Eric and Martin continually drop statements like ""x" is a great exercise", or "
 
 # Paper Ideas
 1. Read through "Multiple Facets for Dynamic Information Flow" (we read on Feb 14, 2018) and show its equivalence to choice calculus, and then show how the system in that paper can be extended to ternary choices easily with the choice calculus.
+2. Survey of SMT solver applications in Programming Languages
