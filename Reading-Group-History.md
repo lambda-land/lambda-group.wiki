@@ -3,6 +3,10 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| May 9 | Automated Feedback Generation for Introductory Programming Assignments | PLDI '13 | Rishabh Singh, Sumit Gulwani, Armando Solar-Lezama | Whole Paper | Mihai |
+| May 2 | Imperative functional programming | POPL '93 | Simon Peyton Jones, Phillip Wadler | Whole Paper | Parisa |
+| April 25 | Domain Specific Embedded Compilers | DSL '99 |  Daan Leijen, Erik Meijer | Whole Paper | Qiaoran |
+| April 18 | LiquidHaskell: Experience with Refinement Types in the Real World | | Niki Vazou, Eric L. Seidel, Ranjit Jhala | Whole Paper | Alex |
 | April 11 | Folding Domain-Specific Languages: Deep and Shallow Embeddings | ICFP '14 | Jeremy Gibbons, Nicolas Wu | Whole Paper | Karl |
 | April 4 | Linear Types can change the world! | IFIP 1990 | Phillip Wadler | Whole Paper | Ghadeer |
 | Mar 7 | An Introduction to Algebraic Effects and Handlers Invited tutorial paper |  | Matija Pretnar | Whole Paper | Ghadeer |
