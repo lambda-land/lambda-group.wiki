@@ -3,6 +3,8 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| May 30 | How to write a financial contract | | Simon Peyton Jones, Jean-Marc Eber | Whole paper | Jeff |
+| May 23 | VSAT presentation for FOSD 2018 | FOSD 2018 | Jeff | | Jeff |
 | May 16 | The Essence of the Iterator Pattern | JFP | Jeremy Gibbons, Bruno C.d.S. Oliveira | Sections 1-4 inclusive | Jeff |
 | May 9 | Automated Feedback Generation for Introductory Programming Assignments | PLDI '13 | Rishabh Singh, Sumit Gulwani, Armando Solar-Lezama | Whole Paper | Mihai |
 | May 2 | Imperative functional programming | POPL '93 | Simon Peyton Jones, Phillip Wadler | Whole Paper | Parisa |
