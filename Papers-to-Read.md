@@ -3,7 +3,7 @@ This page collects papers that we may want to read in future reading groups.
 ## Links to external lists:
  * [Classic papers in PL and logic](https://www.cs.cmu.edu/~crary/819-f09/)
  * [Another list of PL and logic papers](http://plfmse.cs.illinois.edu/node/21)
- * [Papers we love, a bunch of great CS papers on a range of topics](https://github.com/papers-we-love/papers-we-love)
+ * [Papers we love: a bunch of great CS papers on a range of topics](https://github.com/papers-we-love/papers-we-love)
 
 ## Specific Papers mentioned in Reading Group
  *  [Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
