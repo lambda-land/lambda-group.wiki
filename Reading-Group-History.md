@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2017-2018
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Summer 2018| [Software Foundations](https://softwarefoundations.cis.upenn.edu/) | | | | Volume 1 | | 
 | May 30 | How to write a financial contract | | Simon Peyton Jones, Jean-Marc Eber | Whole paper | Jeff |
 | May 23 | VSAT presentation for FOSD 2018 | FOSD 2018 | Jeff | | Jeff |
 | May 16 | The Essence of the Iterator Pattern | JFP | Jeremy Gibbons, Bruno C.d.S. Oliveira | Sections 1-4 inclusive | Jeff |
