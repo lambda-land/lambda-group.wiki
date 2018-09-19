@@ -1,1 +1,1 @@
- * [[Reading Group]] -- meets Wed 2pm, KEC 3057. Research presentations may also take place during this meeting
+ * [[Reading Group]] -- meets Wed 11am, KEC 3057. Research presentations may also take place during this meeting
