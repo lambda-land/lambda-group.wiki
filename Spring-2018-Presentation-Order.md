@@ -1,26 +1,26 @@
-### Random Order
-1. Ghadeer
-2. Karl
-3. Alex
-4. Qiaoran
-5. Parisa
-6. Mihai
-7. Magesh
-8. Jeff
-9. Open
-10. Open
+### Semi Random Order
+1. Ghadeer 
+2. Parisa
+3. Prashant 
+4. Ameya
+5. Mihai
+6. Qiaoran
+7.
+8. Divya
+9. Nasrin
+10. Jeff
 
 
 ### Schedule
-| Date | Person | Activity |
-|------|--------|----------|
-| Apr 4 | Ghadeer | Paper |
-| Apr 11 | Karl | Paper |
-| Apr 18 | Alex | Paper |
-| Apr 25 | Qiaoran | Paper |
-| May 2 | Parisa | Paper |
-| May 9 | Mihai | Paper |
-| May 16 | Magesh | Paper |
-| May 23 | Jeff | Paper |
-| May 30 | ___ | ?? |
-| June 6 | ___ | ?? |
+| Date | Person |
+|------|--------|
+| Sep 26 | Ghadeer|
+| Oct 3 | Parisa |
+| Oct 10 | Prashant |
+| Oct 17 | Ameya |
+| Oct 24 | Mihai  |
+| Oct 31 | Qiaoran  |
+| Nov 7 |  |
+| Nov 14 | Divya  |
+| Nov 21 | Nasrin  |
+| Nov 28 | Jeff |
