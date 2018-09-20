@@ -1,3 +1,15 @@
+## Variability aware analysis
+
+## Symbolic Execution
+
+## Abstract Machines
+
+## Other topics
+
+* Compiler backends
+
+* Software product line stuff
+
 ## Functional Programming:
  * Bird, Functional Algorithm Design
  * Bird, Algebraic Identities for Program Calculation
