@@ -39,3 +39,8 @@ This page collects papers that we may want to read in future reading groups.
   * [Trouble Shared is Trouble Halved](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=50092DF88672406B8486DED088B3E9E1?doi=10.1.1.10.1217&rep=rep1&type=pdf)
     - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a Tag tree with explicit sharing and without dimensions.
 
+
+## Others
+
+Differential Symbolic Execution" by Suzette Person, Matthew B. Dwyer,
+Sebastian G. Elbaum, and Corina S. Pasareanu
