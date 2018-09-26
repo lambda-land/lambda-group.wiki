@@ -26,6 +26,9 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: Understand the free monad design pattern for DSLs, get insight into the relationships between monads, monad transformers, effects, etc.
 
 ## Other Papers:
+
+
+* ["Differential Symbolic Execution"](https://dl.acm.org/citation.cfm?id=1453131) by Suzette Person, Matthew B. Dwyer, Sebastian G. Elbaum, and Corina S. Pasareanu
  * [Theorems For Free](http://delivery.acm.org/10.1145/100000/99404/p347-wadler.pdf?ip=71.237.204.135&id=99404&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2EB0DB106CB80D9271%2E4D4702B0C3E38B35&CFID=849510487&CFTOKEN=53983170&__acm__=1515517042_f603e1c4a3be58f468b697b6d631a4c0)
  * [Theorems For Free For Free](http://homepages.inf.ed.ac.uk/wadler/papers/parablame/parablame.pdf)
  * [Zippers](https://www.st.cs.uni-saarland.de/edu/seminare/2005/advanced-fp/docs/huet-zipper.pdf)
@@ -40,7 +43,3 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a Tag tree with explicit sharing and without dimensions.
 
 
-## Others
-
-Differential Symbolic Execution" by Suzette Person, Matthew B. Dwyer,
-Sebastian G. Elbaum, and Corina S. Pasareanu
