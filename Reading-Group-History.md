@@ -4,6 +4,7 @@ See also: [[Papers to Read]]
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Sep 26 | [Typed Faceted Values for Secure Information Flow in Haskell](https://www.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-14-07.pdf) | |Thomas H. Austin,Kenneth Knowles,Cormac Flanagan | Whole paper | Ghadeer | 
+| Oct 3 | [Martin-Lof Type Theory](http://www.cse.chalmers.se/~bengt/papers/hlcs.pdf) | |B. Nordstrom, K. Petersson, and J. M. Smith | 1-4 (inclusive) | Parisa | 
 
 ### 2017-2018
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
