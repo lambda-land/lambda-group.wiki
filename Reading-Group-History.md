@@ -6,8 +6,6 @@ See also: [[Papers to Read]]
 
 | Oct 17 | [Dependent Type Providers](http://www.davidchristiansen.dk/pubs/dependent-type-providers.pdf) | |David Raymond Christiansen | Whole paper| Qiaoran | 
 | Oct 10 | [A Survey of Symbolic Execution Techniques](https://dl.acm.org/citation.cfm?id=3182657) | CSUR |Baldoni, R, .. etc  | 1-4 (inclusive) | Prashant | 
-
-
 | Oct 3 | [Martin-Lof Type Theory](http://www.cse.chalmers.se/~bengt/papers/hlcs.pdf) | |B. Nordstrom, K. Petersson, and J. M. Smith | 1-4 (inclusive) | Parisa | 
 | Sep 26 | [Typed Faceted Values for Secure Information Flow in Haskell](https://www.soe.ucsc.edu/sites/default/files/technical-reports/UCSC-SOE-14-07.pdf) | |Thomas H. Austin,Kenneth Knowles,Cormac Flanagan | Whole paper | Ghadeer | 
 
