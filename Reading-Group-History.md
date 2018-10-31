@@ -3,6 +3,9 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+
+| Oct 31 | [Scopes as Types](https://hendrik.van-antwerpen.net/publications/AntwerpenBPRV18.pdf) | |Hendrik van Antwerpen, Casper Bach Poulsen, Arjen Rouvoet, Eelco Visser | Whole paper (2.4, 2.5 optional)| Ameya | 
+| Oct 24 | [SymInfer: inferring program invariants using symbolic states](https://dl.acm.org/citation.cfm?id=3155662) | |T. Nguyen, M. Dwyer, and W. Visser | Whole paper| Mihai | 
 | Oct 17 | [Dependent Type Providers](http://www.davidchristiansen.dk/pubs/dependent-type-providers.pdf) | |David Raymond Christiansen | Whole paper| Qiaoran | 
 | Oct 10 | [A Survey of Symbolic Execution Techniques](https://dl.acm.org/citation.cfm?id=3182657) | CSUR |Baldoni. R, .. etc  | 1-4 (inclusive) | Prashant | 
 | Oct 3 | [Martin-Lof Type Theory](http://www.cse.chalmers.se/~bengt/papers/hlcs.pdf) | |B. Nordstrom, K. Petersson, and J. M. Smith | 1-4 (inclusive) | Parisa | 
