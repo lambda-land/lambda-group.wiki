@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Nov 14 | [Live Functional Programming with Typed Holes](https://arxiv.org/abs/1805.00155) | |Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | Whole paper | Divya | 
 | Oct 31 | [Scopes as Types](https://hendrik.van-antwerpen.net/publications/AntwerpenBPRV18.pdf) | |Hendrik van Antwerpen, Casper Bach Poulsen, Arjen Rouvoet, Eelco Visser | Whole paper (2.4, 2.5 optional)| Ameya | 
 | Oct 24 | [SymInfer: inferring program invariants using symbolic states](https://dl.acm.org/citation.cfm?id=3155662) | |T. Nguyen, M. Dwyer, and W. Visser | Whole paper| Mihai | 
 | Oct 17 | [Dependent Type Providers](http://www.davidchristiansen.dk/pubs/dependent-type-providers.pdf) | |David Raymond Christiansen | Whole paper| Qiaoran | 
