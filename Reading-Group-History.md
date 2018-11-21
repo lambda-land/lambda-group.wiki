@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Nov 21 | [Functional Pearl: Trouble Shared is Trouble Halved](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=50092DF88672406B8486DED088B3E9E1?doi=10.1.1.10.1217&rep=rep1&type=pdf) | |Richard Bird and Ralf Hinze | Whole paper | Nasrin | 
 | Nov 14 | [Live Functional Programming with Typed Holes](https://arxiv.org/abs/1805.00155) | |Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | Whole paper | Divya | 
 | Oct 31 | [Scopes as Types](https://hendrik.van-antwerpen.net/publications/AntwerpenBPRV18.pdf) | |Hendrik van Antwerpen, Casper Bach Poulsen, Arjen Rouvoet, Eelco Visser | Whole paper (2.4, 2.5 optional)| Ameya | 
 | Oct 24 | [SymInfer: inferring program invariants using symbolic states](https://dl.acm.org/citation.cfm?id=3155662) | |T. Nguyen, M. Dwyer, and W. Visser | Whole paper| Mihai | 
