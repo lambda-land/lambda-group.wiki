@@ -40,10 +40,9 @@ This page collects papers that we may want to read in future reading groups.
  * [Notation as a Tool of Thought](http://www.eecg.toronto.edu/~jzhu/csc326/readings/iverson.pdf)
     - Reason: Seems interesting and is a Turing award speech, although rather long this could fit for a reprieve from more technically minded papers.
   * [Trouble Shared is Trouble Halved](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=50092DF88672406B8486DED088B3E9E1?doi=10.1.1.10.1217&rep=rep1&type=pdf)
-    - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a 
+    - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a Tag tree with explicit sharing and without dimensions.
 
 ## Dependent Type Theory
-Tag tree with explicit sharing and without dimensions.
   * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
     - Reason: Idris2, named [Blowden](https://github.com/edwinb/Blodwen) type system is based on this paper.
 
