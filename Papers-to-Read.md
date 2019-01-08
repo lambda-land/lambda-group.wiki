@@ -41,6 +41,10 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: Seems interesting and is a Turing award speech, although rather long this could fit for a reprieve from more technically minded papers.
   * [Trouble Shared is Trouble Halved](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=50092DF88672406B8486DED088B3E9E1?doi=10.1.1.10.1217&rep=rep1&type=pdf)
     - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a Tag tree with explicit sharing and without dimensions.
+* [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf)
+   - It's on GHC's new "deriving via" feature, which is a super elegant solution to making Haskell's type class deriving mechanism extensible, without requiring anything yucky like Template Haskell or generic programming.
+
+
 
 ## Dependent Type Theory
   * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
