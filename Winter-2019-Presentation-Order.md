@@ -7,8 +7,7 @@
 6. Prashant
 7. Nasrin
 8. Divya
-9. 
-10.
+
 
 
 ### Schedule
@@ -22,4 +21,3 @@
 | Feb 13 | Prashant |
 | Feb 20 | Nasrin |
 | Feb 27 | Divya  |
-| Mar 6 | |
