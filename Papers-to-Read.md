@@ -44,7 +44,8 @@ This page collects papers that we may want to read in future reading groups.
 * [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf)
    - It's on GHC's new "deriving via" feature, which is a super elegant solution to making Haskell's type class deriving mechanism extensible, without requiring anything yucky like Template Haskell or generic programming.
 
-
+## Type Level Programming
+  * [Faking it: Simulating Dependent types in Haskell](https://dl.acm.org/citation.cfm?id=968421)
 
 ## Dependent Type Theory
   * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
