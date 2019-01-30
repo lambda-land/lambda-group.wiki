@@ -3,6 +3,8 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Jan 30 | [Gradual Program Verification](https://www.springer.com/cda/content/document/cda_downloaddocument/9783319737201-c2.pdf?SGWID=0-0-45-1629668-p181332022) | VMCAI 2018 | Johannes Bader, Jonathan Aldrich, Eric Tanter | Whole Paper | Divya | 
+| Jan 23 | [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf) | Scheme and Functional Programming 2006 | Jeremy G. Siek, Walid Taha | Whole Paper | Ameya | 
 | Jan 9 | [Build Systems à la carte](https://dl.acm.org/citation.cfm?doid=3243631.3236774) | ICFP 2018 |Andrey Mokhov, Neil Mitchell, Simon Peyton Jones | Sections 1-3 inclusive | Jeff | 
 | Nov 21 | [Functional Pearl: Trouble Shared is Trouble Halved](http://citeseerx.ist.psu.edu/viewdoc/download;jsessionid=50092DF88672406B8486DED088B3E9E1?doi=10.1.1.10.1217&rep=rep1&type=pdf) | |Richard Bird and Ralf Hinze | Whole paper | Nasrin | 
 | Nov 14 | [Live Functional Programming with Typed Holes](https://arxiv.org/abs/1805.00155) | |Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | Whole paper | Divya | 
