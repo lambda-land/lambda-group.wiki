@@ -3,6 +3,8 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Feb 20 | [Propositions as Types](http://delivery.acm.org/10.1145/2700000/2699407/p75-wadler.pdf?ip=128.193.154.163&id=2699407&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1550694733_72e41b2d06a14cbc25d2e0210f8cdda1) |  | Philip Wadler | Whole Paper | Prashant | 
+
 | Feb 13 | [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf) | Haskel Symposium | Baldur Blondal, Andres Loh, Ryan Scott| Whole Paper | Mihai | 
 | Feb 6 | [Monads for Functional Programming](http://homepages.inf.ed.ac.uk/wadler/papers/marktoberdorf/baastad.pdf) | | Philip Wadler | Sections 1-3 inclusive, Section 5 optional | Parisa | 
 | Jan 30 | [Gradual Program Verification](https://www.springer.com/cda/content/document/cda_downloaddocument/9783319737201-c2.pdf?SGWID=0-0-45-1629668-p181332022) | VMCAI 2018 | Johannes Bader, Jonathan Aldrich, Eric Tanter | Whole Paper | Divya | 
