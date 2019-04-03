@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| Apr 03 | [Idris, a General Purpose Dependently Typed Programming Language: Design and Implementation](https://pdfs.semanticscholar.org/1407/220ca09070233dca256433430d29e5321dc2.pdf) | JFP 2013 | Edwin Brady | 3 - 4.4 (Inclusive) | Parisa
 | Mar 13 | [Haskell Boards the Ferry](https://db.inf.uni-tuebingen.de/staticfiles/publications/ferryhaskell.pdf) | | George Giorgidze, Torsten Grust, Tom Schreiber, and Jeroen Weijers | Whole paper | Qiaoran |
 | Mar 6 | A Short Introduction to Systems F and Fω | | Pablo Nogueira | Whole paper| Nasrin |
 | Feb 20 | [Propositions as Types](http://delivery.acm.org/10.1145/2700000/2699407/p75-wadler.pdf?ip=128.193.154.163&id=2699407&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2E4D4702B0C3E38B35%2E4D4702B0C3E38B35&__acm__=1550694733_72e41b2d06a14cbc25d2e0210f8cdda1) | Communications of the ACM, Dec 10 2015 | Philip Wadler | Whole Paper | Prashant | 
