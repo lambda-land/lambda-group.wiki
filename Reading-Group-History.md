@@ -1,7 +1,7 @@
 See also: [[Papers to Read]]
 
 ### 2018-2019
-| Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
+| Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Apr 10 | [Idris, a General Purpose Dependently Typed Programming Language: Design and Implementation](https://pdfs.semanticscholar.org/1407/220ca09070233dca256433430d29e5321dc2.pdf) | JFP 2013 | Edwin Brady | 3 - 4.4 (Inclusive) | Jeff
 | Apr 03 | [Idris, a General Purpose Dependently Typed Programming Language: Design and Implementation](https://pdfs.semanticscholar.org/1407/220ca09070233dca256433430d29e5321dc2.pdf) | JFP 2013 | Edwin Brady | 3 - 4.4 (Inclusive) | Parisa
