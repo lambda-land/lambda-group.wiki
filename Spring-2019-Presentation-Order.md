@@ -1,12 +1,11 @@
 1. Parisa
 2. Jeff
 3. Mihai
-4. Ghadeer
-5. Prashant
-6. Qiaoran
-7. Nasrin
-8. Divya
-9. Ameya
+4. Ameya
+5. Qiaoran
+6. Nasrin
+7. Divya
+8. Prashant
 
 
 
