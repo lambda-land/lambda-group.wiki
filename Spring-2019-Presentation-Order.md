@@ -15,9 +15,8 @@
 | Apr 3 | Parisa |
 | Apr 10 | Jeff |
 | Apr 17 | Mihai |
-| Apr 24 | Ghadeer |
-| May 1 | Prashant |
-| May 8 | Qiaoran |
-| May 15 | Nasrin |
-| May 22 | Divya |
-| May 29 | Ameya |
+| Apr 24 | Ameya |
+| May 1 | Qiaoran |
+| May 8 | Nasrin |
+| May 15 | Divya |
+| May 22 | Prashant |
