@@ -51,8 +51,12 @@ This page collects papers that we may want to read in future reading groups.
 ## Type Level Programming
   * [Faking it: Simulating Dependent types in Haskell](https://dl.acm.org/citation.cfm?id=968421)
 
-## Dependent Type Theory
+## Dependent Type Theory Papers
   * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
     - Reason: Idris2, named [Blowden](https://github.com/edwinb/Blodwen) type system is based on this paper.
-
+  * [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://archive-pml.github.io/martin-lof/pdfs/Truth-of-a-Proposition-Evidence-of-a-Judgment-1987.pdf)
+  * [An algorithm for type-checking dependent types](https://www.sciencedirect.com/science/article/pii/0167642395000216?via%3Dihub)
+  * [Local Type Inference](https://dl.acm.org/citation.cfm?id=268967)
+  * [On Sense and Reference" (Über Sinn und Bedeutung)](https://ssl.uh.edu/~garson/SenseandReference.pdf)
+  * [Constructive mathematics and computer programming](https://www.cs.tufts.edu/~nr/cs257/archive/per-martin-lof/constructive-math.pdf)
 
