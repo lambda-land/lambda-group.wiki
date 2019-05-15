@@ -3,6 +3,8 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| May 17 | Algorithmic Debugging forLazy Functional Languages | JFP 1994 | Henrik Nilsson and Peter Fritzson | Not Section 6 | Divya
+| May 8 | An overview of the PL.8 compiler | 1984 ACM | Mark A. Auslander, Martin Hopkins | Whole Paper | Nasrin
 | May 1 | Chapter 17: Program transformation and the operational approach | Functional Programming. Addison-Wesley, 1988. |    Anthony J. Field and Peter Harrison | Whole Chapter | Qiaoran
 | Apr 24 | [Deforestation: Transformation to eliminate trees](https://link.springer.com/content/pdf/10.1007/3-540-19027-9_23.pdf) |  | Phil Wadler | Whole Paper | Ameya
 | Apr 17 | [Idris, a General Purpose Dependently Typed Programming Language: Design and Implementation](https://pdfs.semanticscholar.org/1407/220ca09070233dca256433430d29e5321dc2.pdf) | JFP 2013 | Edwin Brady | 3 - 4.4 (Inclusive) | Mihai
