@@ -3,6 +3,7 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
+| May 22 | Total Function Programming | JFP 2004 | D.A. Turner | Whole Paper | Prashant
 | May 17 | Algorithmic Debugging forLazy Functional Languages | JFP 1994 | Henrik Nilsson and Peter Fritzson | Not Section 6 | Divya
 | May 8 | An overview of the PL.8 compiler | 1984 ACM | Mark A. Auslander, Martin Hopkins | Whole Paper | Nasrin
 | May 1 | Chapter 17: Program transformation and the operational approach | Functional Programming. Addison-Wesley, 1988. |    Anthony J. Field and Peter Harrison | Whole Chapter | Qiaoran
