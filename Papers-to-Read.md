@@ -59,4 +59,5 @@ This page collects papers that we may want to read in future reading groups.
   * [Local Type Inference](https://dl.acm.org/citation.cfm?id=268967)
   * [On Sense and Reference" (Über Sinn und Bedeutung)](https://ssl.uh.edu/~garson/SenseandReference.pdf)
   * [Constructive mathematics and computer programming](https://www.cs.tufts.edu/~nr/cs257/archive/per-martin-lof/constructive-math.pdf)
+  * [Elimination with a motive](http://www.e-pig.org/downloads/elim.pdf)
 
