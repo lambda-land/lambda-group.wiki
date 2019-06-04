@@ -60,4 +60,5 @@ This page collects papers that we may want to read in future reading groups.
   * [On Sense and Reference" (Über Sinn und Bedeutung)](https://ssl.uh.edu/~garson/SenseandReference.pdf)
   * [Constructive mathematics and computer programming](https://www.cs.tufts.edu/~nr/cs257/archive/per-martin-lof/constructive-math.pdf)
   * [Elimination with a motive](http://www.e-pig.org/downloads/elim.pdf)
+  * [Computation and Reasoning: A Type Theory for Computer Science](https://www.amazon.com/Computation-Reasoning-Computer-International-Monographs/dp/0198538359) This is a book
 
