@@ -5,16 +5,16 @@ See also: [[Papers to Read]]
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Jun 19 | The Cambridge handbook of computing education research (CEdR) | |  | Ch 0, 1 | Parisa
 | Jun 26 | The Cambridge handbook of CEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
-| Jul 3 | CEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
-| Jul 10 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 13 | Prashant
-| Jul 17 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 14 | Jeff
-| Jul 24 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 16 | Kay
-| Jul 31 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 17 | Parisa
-| Aug 7 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 19 | Ameya
-| Aug 14 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 20 | Divya
-| Aug 21 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 24 | Prashant
-| Aug 28 | The Cambridge handbook of computing education research, Ch0,1 | |  | ? | Jeff
-| Sep 4 | The Cambridge handbook of computing education research, Ch0,1 | |  | ? | Kay
+| Jul 3 | The Cambridge handbook of CEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
+| Jul 10 | The Cambridge handbook of CEdR | |  | Ch 13 | Prashant
+| Jul 17 | The Cambridge handbook of CEdR | |  | Ch 14 | Jeff
+| Jul 24 | The Cambridge handbook of CEdR | |  | Ch 16 | Kay
+| Jul 31 | The Cambridge handbook of CEdR | |  | Ch 17 | Parisa
+| Aug 7 | The Cambridge handbook of CEdR | |  | Ch 19 | Ameya
+| Aug 14 | The Cambridge handbook of CEdR | |  | Ch 20 | Divya
+| Aug 21 | The Cambridge handbook of CEdR | |  | Ch 24 | Prashant
+| Aug 28 | ? | |  | ? | Jeff
+| Sep 4 | ? | |  | ? | Kay
 | May 29th | Typed Tagless Final Interpreters | | Oleg Kiselyov | 1-2.3, 2.4, inclusive | Parisa
 | May 22 | Total Function Programming | JFP 2004 | D.A. Turner | Whole Paper | Prashant
 | May 17 | Algorithmic Debugging forLazy Functional Languages | JFP 1994 | Henrik Nilsson and Peter Fritzson | Not Section 6 | Divya
