@@ -4,7 +4,7 @@ See also: [[Papers to Read]]
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Jun 19 | The Cambridge handbook of computing education research (CEdR) | |  | Ch 0, 1 | Parisa
-| Jun 26 | CEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
+| Jun 26 | The Cambridge handbook of CEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
 | Jul 3 | CEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
 | Jul 10 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 13 | Prashant
 | Jul 17 | The Cambridge handbook of computing education research, Ch0,1 | |  | Ch 14 | Jeff
