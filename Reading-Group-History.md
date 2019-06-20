@@ -3,18 +3,18 @@ See also: [[Papers to Read]]
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
-| Jun 19 | The Cambridge handbook of computing education research (CEdR) | |  | Ch 0, 1 | Parisa
-| Jun 26 | The Cambridge handbook of CEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
-| Jul 3 | The Cambridge handbook of CEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
-| Jul 10 | The Cambridge handbook of CEdR | |  | Ch 13 | Prashant
-| Jul 17 | The Cambridge handbook of CEdR | |  | Ch 14 | Jeff
-| Jul 24 | The Cambridge handbook of CEdR | |  | Ch 16 | Kay
-| Jul 31 | The Cambridge handbook of CEdR | |  | Ch 17 | Parisa
-| Aug 7 | The Cambridge handbook of CEdR | |  | Ch 19 | Ameya
-| Aug 14 | The Cambridge handbook of CEdR | |  | Ch 20 | Divya
-| Aug 21 | The Cambridge handbook of CEdR | |  | Ch 24 | Prashant
+| Jun 19 | The Cambridge handbook of computing education research (CHofCEdR) | |  | Ch 0, 1 | Parisa
+| Jun 26 | CHofCEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
+| Jul 3 | CHofCEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
+| Jul 10 | CHofCEdR | |  | Ch 13 | Prashant
+| Jul 17 | CHofCEdR | |  | Ch 14 | Jeff
+| Jul 24 | CHofCEdR | |  | Ch 16 | Kai
+| Jul 31 | CHofCEdR | |  | Ch 17 | Parisa
+| Aug 7 | CHofCEdR | |  | Ch 19 | Ameya
+| Aug 14 | CHofCEdR | |  | Ch 20 | Divya
+| Aug 21 | CHofCEdR | |  | Ch 24 | Prashant
 | Aug 28 | ? | |  | ? | Jeff
-| Sep 4 | ? | |  | ? | Kay
+| Sep 4 | ? | |  | ? | Kai
 | May 29th | Typed Tagless Final Interpreters | | Oleg Kiselyov | 1-2.3, 2.4, inclusive | Parisa
 | May 22 | Total Function Programming | JFP 2004 | D.A. Turner | Whole Paper | Prashant
 | May 17 | Algorithmic Debugging forLazy Functional Languages | JFP 1994 | Henrik Nilsson and Peter Fritzson | Not Section 6 | Divya
