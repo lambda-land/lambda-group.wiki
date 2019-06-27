@@ -8,8 +8,8 @@ See also: [[Papers to Read]]
 | Jul 3 | CHofCEdR | |  | Ch 12 from (including) 12.3.5 to the end | Divya
 | Jul 10 | CHofCEdR | |  | Ch 13 | Prashant
 | Jul 17 | CHofCEdR | |  | Ch 14 | Jeff
-| Jul 24 | CHofCEdR | |  | Ch 16 | Kai
-| Jul 31 | CHofCEdR | |  | Ch 17 | Parisa
+| Jul 24 | CHofCEdR | |  | Ch 17 | Kai
+| Jul 31 | CHofCEdR | |  | Ch 16 | Parisa
 | Aug 7 | CHofCEdR | |  | Ch 19 | Ameya
 | Aug 14 | CHofCEdR | |  | Ch 20 | Divya
 | Aug 21 | CHofCEdR | |  | Ch 24 | Prashant
