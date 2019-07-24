@@ -12,9 +12,9 @@ See also: [[Papers to Read]]
 | Jul 31 | CHofCEdR | |  | Ch 16 | Jeff
 | Aug 7 | CHofCEdR | |  | Ch 17 | Parisa
 | Aug 14 | CHofCEdR | |  | Ch 19 | Divya
-| Aug 21 | CHofCEdR | |  | Ch 20 | Prashant
-| Aug 28 | ? | |  | Ch 24 | Jeff
-| Sep 4 | ? | |  | ? | Kai
+| Aug 21 | CHofCEdR | |  | Ch 24 | Prashant
+| Aug 28 | ? | |  | ? | Jeff
+| Sep 4 | CHofCEdR | |  | Ch 20 | Kai
 | May 29th | Typed Tagless Final Interpreters | | Oleg Kiselyov | 1-2.3, 2.4, inclusive | Parisa
 | May 22 | Total Function Programming | JFP 2004 | D.A. Turner | Whole Paper | Prashant
 | May 17 | Algorithmic Debugging forLazy Functional Languages | JFP 1994 | Henrik Nilsson and Peter Fritzson | Not Section 6 | Divya
