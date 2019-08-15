@@ -12,8 +12,8 @@ See also: [[Papers to Read]]
 | Jul 31 | CHofCEdR | |  | Ch 16 | Jeff
 | Aug 7 | CHofCEdR | |  | Ch 17 | Parisa
 | Aug 14 | CHofCEdR | |  | Ch 19 | Divya
-| Aug 21 | CHofCEdR | |  | Ch 24 | Prashant
-| Aug 28 | ? | |  | ? | Jeff
+| Aug 21 | - | |  | - | -
+| Aug 28 | CHofCEdR | |  | Ch 24 | Jeff
 | Sep 4 | CHofCEdR | |  | Ch 20 | Kai
 | May 29th | Typed Tagless Final Interpreters | | Oleg Kiselyov | 1-2.3, 2.4, inclusive | Parisa
 | May 22 | Total Function Programming | JFP 2004 | D.A. Turner | Whole Paper | Prashant
