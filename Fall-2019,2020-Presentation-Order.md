@@ -10,3 +10,23 @@
 | Nov 18 | Prashant |
 | Nov 25 | Ghadeer |
 | Dec 2 | Jeff |
+
+### Topics
+  - Gradual Typing
+    - People
+      - Parisa
+      - Nasrin
+      - Fariba
+  - Language Design
+    - Notation
+    - People
+      - Alex
+      - Ghadeer
+      - Jeff
+      - Prashant
+  - Foundational
+    - New papers please
+    - People
+      - Daniyal
+      - Divya
+      - Kai
