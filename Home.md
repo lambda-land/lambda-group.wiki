@@ -1,1 +1,1 @@
- * [[Reading Group]] -- meets weekly on Wed 1pm, KEC 3114. Starting Jan 07. 
+ * [[Reading Group]] -- meets weekly on Monday 11 am - Noon, KEC 3057
