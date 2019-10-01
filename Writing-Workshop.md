@@ -1,0 +1,53 @@
+# Writing Workshop Ideas
+
+ * Track things you're working to improve.
+
+   * Maintain a list of 2-3 things you're trying to improve, apply these in
+     your weekly writing.
+ 
+ * For live editing, break paragraph into lines and write new lines below old
+   lines so we can keep track of the before and after.
+
+
+# Collected Writing Tips
+
+## Paragraph structure
+
+Use topic sentences to help clarify the goal of each paragraph.
+
+Here's a good general paragraph structure (of course, this is something it's
+very common to deviate from, but it's a good default):
+
+ * Start: A topic sentence that states a claim (that advances the overall
+   argument of the section).
+
+ * Loop 1-2 (maybe 3) times:
+
+   * A sentence that supports that claim by providing some form of
+     evidence/argument/supporting definition/clarification/etc.
+   
+   * 1-2 more sentences that discuss, refine, or provide examples of the
+     evidence.
+
+ * (Optional, but useful when it fits) End: A conclusion sentence that either
+   restates the original claim in the context of the provided evidence and/or
+   supports the transition to the next paragraph.
+
+
+## Paper drafting technique
+
+ 1. Create an "ideal" abstract (we will talk about abstract structure later)
+    that describes the problem, the solution, and the work you "did" to solve
+    it. The reason "did" is in quotes is because you probably haven't done this
+    work yet! The earlier you write this abstract the better since it helps to
+    focus the work on making the abstract come true.
+
+ 2. Create a "skeleton" of section headers.
+
+ 3. For each section, write the topic sentence for every paragraph you plan to
+    write. You can collect evidence that you know of already as bullets under
+    these topic sentences, but the focus is on listing out the topic sentences.
+    The goal here is to *make the central argument/narrative of each section
+    clear*. This is a good time to ask for feedback.
+ 
+ 4. Fill in the paragraphs with evidence and discussion.
