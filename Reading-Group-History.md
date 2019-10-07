@@ -1,4 +1,6 @@
 See also: [[Papers to Read]]
+### 2019-2020
+* Oct 07: Phillip Wadler, [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf), , Whole Paper, Daniel
 
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
