@@ -51,3 +51,22 @@ very common to deviate from, but it's a good default):
     clear*. This is a good time to ask for feedback.
  
  4. Fill in the paragraphs with evidence and discussion.
+
+
+## Motivating examples
+
+Properties of a good motivating example:
+
+ * Comes early.
+   * Makes the discussion concrete as soon as possible.
+   * Can be as early as first paragraph! SPJ does this often. Section 2 at the latest.
+ * Convincing.
+   * Help the reader to *see* the problem and to *believe* that it's a real problem.
+ * Short.
+   * Just as much as is needed to be convincing, and no more!
+   * Important to be able to digest it and move on quickly.
+ * Is ultimately solved/resolved.
+   * Show off your solution. This may happen early as a sneak peak, or later if more build-up is needed.
+   * Complete the arc of the narrative. Satisfying for the reader.
+
+In the narrative arc of the whole paper, the motivating example is a concrete "impetus to action". Can give an abstract impetus, but concrete is better ("show don't tell").
