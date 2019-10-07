@@ -1,5 +1,6 @@
 See also: [[Papers to Read]]
 ### 2019-2020
+* Oct 14: Michael D. Adams, [Scrap Your Zippers](https://michaeldadams.org/papers/scrap_your_zippers/ScrapYourZippers-2010.pdf), WGP 09, through section 3 (inclusive), Kai
 * Oct 07: Phillip Wadler, [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf), , Whole Paper, Daniel
 
 ### 2018-2019
