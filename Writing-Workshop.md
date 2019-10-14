@@ -1,3 +1,8 @@
+# Related Pages
+
+ * [[Typography Tips]]
+ * [[LaTeX Tips and Tricks]]
+
 # Writing Workshop Ideas
 
  * Track things you're working to improve.
