@@ -75,3 +75,15 @@ Properties of a good motivating example:
    * Complete the arc of the narrative. Satisfying for the reader.
 
 In the narrative arc of the whole paper, the motivating example is a concrete "impetus to action". Can give an abstract impetus, but concrete is better ("show don't tell").
+
+## Using Semicolons
+
+1. Separating two clauses that could stand alone as independent sentences, but that you want to combine into one sentence for some reason.
+
+   > Oregonians call them "filberts"; everyone else calls them "hazelnuts".
+
+   > It compiled so it probably works; there's no need to test it.
+
+2. Separating elements in a list where one or more of the list elements contain commas.
+
+   > The Fellowship consisted of Gandalf the Grey; Legolas, Prince of the Woodland Realm; Gimli son of Gloin; Aragorn, Chief of the Dunedain, also known as Strider; Boromir, Lord of Gondor; and four hobbits named Frodo, Sam, Merry, and Pippin.
