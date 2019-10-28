@@ -1,5 +1,7 @@
 See also: [[Papers to Read]]
 ### 2019-2020
+* Oct 28: David Harel, [StateCharts: A Visual Formalism for complex systems](https://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf),, Sections 1-3 (inclusive), Alex
+* Oct 21: Luc Maranget, [Functional Satisfaction](pauillac.inria.fr/~maranget/enum/pearl.ps),, whole paper, Divya
 * Oct 14: Michael D. Adams, [Scrap Your Zippers](https://michaeldadams.org/papers/scrap_your_zippers/ScrapYourZippers-2010.pdf), WGP 09, through section 3 (inclusive), Kai
 * Oct 07: Phillip Wadler, [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf), , Whole Paper, Daniel
 
