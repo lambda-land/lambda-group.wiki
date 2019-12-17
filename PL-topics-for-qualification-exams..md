@@ -6,7 +6,7 @@
 
 * Lambda calculus (untyped, simply typed) [CS 581].
 
-* Small and big step semantics [CS 585].
+* Small vrc big step semantics [CS 585].
 
 * Denotational vrc operational semantics [CS 585].
 
