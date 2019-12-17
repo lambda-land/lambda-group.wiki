@@ -2,12 +2,12 @@
 
 **Feel free to add topics (would also help to mention the class name associated).**
 
-* Dynamic vrc static typing [CS 581].
+* Dynamic vs static typing [CS 581].
 
 * Lambda calculus (untyped, simply typed) [CS 581].
 
-* Small vrc big step semantics [CS 585].
+* Small vs big step semantics [CS 585].
 
-* Denotational vrc operational semantics [CS 585].
+* Denotational vs operational semantics [CS 585].
 
 
