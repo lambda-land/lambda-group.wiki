@@ -30,7 +30,30 @@ This page collects papers that we may want to read in future reading groups.
 
 * ["Deforestation: Transforming programs to eliminate trees"](https://link.springer.com/content/pdf/10.1007/3-540-19027-9_23.pdf) by Philip Wadler
 
-## Other Papers:
+## Type Level Programming
+  * [Faking it: Simulating Dependent types in Haskell](https://dl.acm.org/citation.cfm?id=968421)
+
+## Dependent Type Theory Papers
+  * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
+    - Reason: Idris2, named [Blowden](https://github.com/edwinb/Blodwen) type system is based on this paper.
+  * [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://archive-pml.github.io/martin-lof/pdfs/Truth-of-a-Proposition-Evidence-of-a-Judgment-1987.pdf)
+  * [An algorithm for type-checking dependent types](https://www.sciencedirect.com/science/article/pii/0167642395000216?via%3Dihub)
+  * [Local Type Inference](https://dl.acm.org/citation.cfm?id=268967)
+  * [On Sense and Reference" (Über Sinn und Bedeutung)](https://ssl.uh.edu/~garson/SenseandReference.pdf)
+  * [Constructive mathematics and computer programming](https://www.cs.tufts.edu/~nr/cs257/archive/per-martin-lof/constructive-math.pdf)
+  * [Elimination with a motive](http://www.e-pig.org/downloads/elim.pdf)
+  * [Computation and Reasoning: A Type Theory for Computer Science](https://www.amazon.com/Computation-Reasoning-Computer-International-Monographs/dp/0198538359) This is a book
+
+## Generic Programming
+  * [True Sums of Products](http://edsko.net/pubs/TrueSumsOfProducts.pdf)
+
+## Type Theory Papers
+  * https://web.eecs.umich.edu/~weimerw/2008-615/reading/wright92syntactic.pdf
+
+## Domain Specific Languages
+  * https://davidchristiansen.dk/drafts/error-reflection-submission.pdf
+
+## Other Papers
 
 * ["Differential Symbolic Execution"](https://dl.acm.org/citation.cfm?id=1453131) by Suzette Person, Matthew B. Dwyer, Sebastian G. Elbaum, and Corina S. Pasareanu
  * [Theorems For Free](http://delivery.acm.org/10.1145/100000/99404/p347-wadler.pdf?ip=71.237.204.135&id=99404&acc=ACTIVE%20SERVICE&key=B63ACEF81C6334F5%2E3B580BAC801349E4%2EB0DB106CB80D9271%2E4D4702B0C3E38B35&CFID=849510487&CFTOKEN=53983170&__acm__=1515517042_f603e1c4a3be58f468b697b6d631a4c0)
@@ -47,18 +70,4 @@ This page collects papers that we may want to read in future reading groups.
     - Reason: A functional pearl that describes a tree with shared nodes called a _nexus_. This sounds a lot like a Tag tree with explicit sharing and without dimensions.
 * [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf)
    - It's on GHC's new "deriving via" feature, which is a super elegant solution to making Haskell's type class deriving mechanism extensible, without requiring anything yucky like Template Haskell or generic programming.
-
-## Type Level Programming
-  * [Faking it: Simulating Dependent types in Haskell](https://dl.acm.org/citation.cfm?id=968421)
-
-## Dependent Type Theory Papers
-  * [Syntax and Semantics of Quantitative Type Thoery](https://bentnib.org/quantitative-type-theory.pdf)
-    - Reason: Idris2, named [Blowden](https://github.com/edwinb/Blodwen) type system is based on this paper.
-  * [Truth of a Proposition, Evidence of a Judgment, Validity of a Proof](https://archive-pml.github.io/martin-lof/pdfs/Truth-of-a-Proposition-Evidence-of-a-Judgment-1987.pdf)
-  * [An algorithm for type-checking dependent types](https://www.sciencedirect.com/science/article/pii/0167642395000216?via%3Dihub)
-  * [Local Type Inference](https://dl.acm.org/citation.cfm?id=268967)
-  * [On Sense and Reference" (Über Sinn und Bedeutung)](https://ssl.uh.edu/~garson/SenseandReference.pdf)
-  * [Constructive mathematics and computer programming](https://www.cs.tufts.edu/~nr/cs257/archive/per-martin-lof/constructive-math.pdf)
-  * [Elimination with a motive](http://www.e-pig.org/downloads/elim.pdf)
-  * [Computation and Reasoning: A Type Theory for Computer Science](https://www.amazon.com/Computation-Reasoning-Computer-International-Monographs/dp/0198538359) This is a book
-
+* [Type Safe Observable Sharing in Haskell](http://ku-fpg.github.io/files/Gill-09-TypeSafeReification.pdf)
