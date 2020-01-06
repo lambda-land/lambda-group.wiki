@@ -48,10 +48,13 @@ This page collects papers that we may want to read in future reading groups.
   * [True Sums of Products](http://edsko.net/pubs/TrueSumsOfProducts.pdf)
 
 ## Type Theory Papers
-  * https://web.eecs.umich.edu/~weimerw/2008-615/reading/wright92syntactic.pdf
+  * [A Syntactic Approach to Type Soundness](https://web.eecs.umich.edu/~weimerw/2008-615/reading/wright92syntactic.pdf)
 
 ## Domain Specific Languages
-  * https://davidchristiansen.dk/drafts/error-reflection-submission.pdf
+  * [Reflect on Your Mistakes!](https://davidchristiansen.dk/drafts/error-reflection-submission.pdf)
+
+## Category Theory
+  * [Computation Types from a Logical Perspective](https://pdfs.semanticscholar.org/32d5/e11089a968dbcaa87105daf9ea401c9f32cc.pdf)
 
 ## Other Papers
 
