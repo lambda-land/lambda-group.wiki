@@ -1,6 +1,6 @@
 See also: [[Papers to Read]]
 ### 2019-2020
-* Jan 8th: D.A. Turner, [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf), JFP, Up to not including Section 3.2, Jeff
+* Jan 8th: D.A. Turner, [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf), JFP, Up to not including Section 3.2,  [**something valuable**], Jeff
 * Nov 25: Jeremy G. Siek, Walid Taha [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf), Scheme and Functional Programming, Whole Paper, Prashant
 * Nov 18: Ben Moseley, Peter Marks, [Out of the Tar Pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf),, Sections Sections: 1 4 5.2 7, Ghadeer
 * Oct 28: David Harel, [StateCharts: A Visual Formalism for complex systems](https://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf),, Sections 1-3 (inclusive), Alex
