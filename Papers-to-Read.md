@@ -6,6 +6,13 @@ This page collects papers that we may want to read in future reading groups.
  * [Papers we love: a bunch of great CS papers on a range of topics](https://github.com/papers-we-love/papers-we-love)
  * [Classic Papers in PL and Logic (Curated by Karl Crary)](https://dblp.uni-trier.de/db/conf/pldi/pldi2004best.html)
 
+## Conferences to check:
+  * ICFP
+  * PLDI
+  * POPL
+  * OOPLSA
+  * GPCE
+
 ## Specific Papers mentioned in Reading Group
  *  [Cardelli, Wegner, Understanding Types, Data Abstraction, and Polymorphism](http://lucacardelli.name/Papers/OnUnderstanding.A4.pdf)
     - This came up in reading group in reference to explaining modules with lambda calculus
