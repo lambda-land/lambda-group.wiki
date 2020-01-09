@@ -1,12 +1,14 @@
 See also: [[Papers to Read]]
 ### 2019-2020
-* Jan 8th: D.A. Turner, [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf), JFP, Up to not including Section 3.2,  [**something valuable**], Jeff
-* Nov 25: Jeremy G. Siek, Walid Taha [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf), Scheme and Functional Programming, Whole Paper, Prashant
-* Nov 18: Ben Moseley, Peter Marks, [Out of the Tar Pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf),, Sections Sections: 1 4 5.2 7, Ghadeer
-* Oct 28: David Harel, [StateCharts: A Visual Formalism for complex systems](https://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf),, Sections 1-3 (inclusive), Alex
-* Oct 21: Luc Maranget, [Functional Satisfaction](pauillac.inria.fr/~maranget/enum/pearl.ps),, whole paper, Divya
-* Oct 14: Michael D. Adams, [Scrap Your Zippers](https://michaeldadams.org/papers/scrap_your_zippers/ScrapYourZippers-2010.pdf), WGP 09, through section 3 (inclusive), Kai
-* Oct 07: Phillip Wadler, [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf), , Whole Paper, Daniel
+| Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
+| ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Jan 8th | [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf) | JUCS 04 | D.A. Turner | Up to not including Section 3.2 | Jeff | something valuable
+| Nov 25 | [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf) | Scheme and Functional Programming |Jeremy G. Siek, Walid Taha | Whole Paper | Prashant | 
+| Nov 18 | [Out of the Tar Pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf) | | Ben Moseley, Peter Marks | Sections: 1 4 5.2 7 | Ghadeer
+| Oct 28 | [StateCharts: A Visual Formalism for complex systems](https://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf) | | David Harel | Sections 1-3 (inclusive) | Alex
+| Oct 21 | [Functional Satisfaction](pauillac.inria.fr/~maranget/enum/pearl.ps) | |  Luc Maranget | whole paper | Divya
+| Oct 14 | [Scrap Your Zippers](https://michaeldadams.org/papers/scrap_your_zippers/ScrapYourZippers-2010.pdf) | WGP 09 |  Michael D. Adams | through section 3 (inclusive) | Kai
+| Oct 07 | [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf) | |  Phillip Wadler | Whole Paper | Daniel | Must read
 
 ### 2018-2019
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
