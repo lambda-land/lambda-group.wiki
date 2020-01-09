@@ -10,4 +10,6 @@
 
 * Denotational vs operational semantics [CS 585].
 
+* Why the let construct should be a construct and not syntactic sugar [CS 582]
+
 
