@@ -1,4 +1,5 @@
 See also: [[Papers to Read]]
+Rating System: Waste of time, Meh, Something valuable, Must read
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
