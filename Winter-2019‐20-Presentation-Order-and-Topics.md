@@ -1,15 +1,14 @@
 ### Schedule
 | Date | Person |
 |------|--------|
-| Jan 8 | Daniel |
-| Jan 15 | Kai |
-| Jan 22 | Divya |
-| Jan 29 | Parisa |
-| Feb 5 | Prashant |
-| Feb 12 | Ghadeer |
-| Feb 19 | Fariba |
-| Feb 26 | Jeff |
-| Mar 4 | Daniel |
+| Jan 15 | Daniel |
+| Jan 22 | Parisa |
+| Jan 29 | Kai |
+| Feb 5 | Divya  |
+| Feb 12 | Prashant |
+| Feb 19 | Ghadeer |
+| Feb 26 | Fariba |
+| Mar 4 |  Jeff |
 
 ### Topics
   - Gradual Typing
