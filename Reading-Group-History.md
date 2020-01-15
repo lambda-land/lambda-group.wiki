@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| Jan 15th | (Call-by-need is clairvoyant call-by-value)[http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf] | ICFP 19 | Jennifer Hackett, Graham Hutton | Up to Section 4 | Daniel | |
+| Jan 15th | [Call-by-need is clairvoyant call-by-value](http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf) | ICFP 19 | Jennifer Hackett, Graham Hutton | Up to Section 4 | Daniel | |
 | Jan 8th | [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf) | JUCS 04 | D.A. Turner | Up to not including Section 3.2 | Jeff | something valuable
 | Nov 25 | [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf) | Scheme and Functional Programming |Jeremy G. Siek, Walid Taha | Whole Paper | Prashant | 
 | Nov 18 | [Out of the Tar Pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf) | | Ben Moseley, Peter Marks | Sections: 1 4 5.2 7 | Ghadeer
