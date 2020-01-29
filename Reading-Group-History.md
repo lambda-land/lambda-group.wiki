@@ -3,6 +3,7 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Jan 29th | [Visualization by Example](https://dl.acm.org/doi/pdf/10.1145/3371117?download=true) | POPL 2020 | ChengLong Wang, Yu Feng, Rastislav Bodik, Alvin Cheung, Isil Dillig | Up to Section 4, not including | Kai |  |
 | Jan 22th | [Call-by-need is clairvoyant call-by-value](http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf) | ICFP 19 | Jennifer Hackett, Graham Hutton | Section 4, First 2 pages of Section 5,Section 6 | Parisa | Must Read |
 | Jan 15th | [Call-by-need is clairvoyant call-by-value](http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf) | ICFP 19 | Jennifer Hackett, Graham Hutton | Up to Section 4 | Daniel | Something Valuable |
 | Jan 8th | [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf) | JUCS 04 | D.A. Turner | Up to not including Section 3.2 | Jeff | something valuable
