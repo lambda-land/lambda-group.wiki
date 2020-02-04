@@ -6,9 +6,9 @@
 | Jan 29 | Kai |
 | Feb 5 | Divya  |
 | Feb 12 | Prashant |
-| Feb 19 | Ghadeer |
+| Feb 19 | Jeff |
 | Feb 26 | Fariba |
-| Mar 4 |  Jeff |
+| Mar 4 | Ghadeer |
 
 ### Topics
   - Gradual Typing
