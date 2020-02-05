@@ -7,7 +7,7 @@
 | Jan 29th | [Visualization by Example](https://dl.acm.org/doi/pdf/10.1145/3371117?download=true) | POPL 2020 | ChengLong Wang, Yu Feng, Rastislav Bodik, Alvin Cheung, Isil Dillig | Up to Section 4, not including | Kai | Meh |
 | Jan 22th | [Call-by-need is clairvoyant call-by-value](http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf) | ICFP 19 | Jennifer Hackett, Graham Hutton | Section 4, First 2 pages of Section 5,Section 6 | Parisa | Must Read |
 | Jan 15th | [Call-by-need is clairvoyant call-by-value](http://www.cs.nott.ac.uk/~pszgmh/clairvoyant.pdf) | ICFP 19 | Jennifer Hackett, Graham Hutton | Up to Section 4 | Daniel | Something Valuable |
-| Jan 8th | [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf) | JUCS 04 | D.A. Turner | Up to not including Section 3.2 | Jeff | something valuable
+| Jan 8th | [Total Functional Programming](http://www.jucs.org/jucs_10_7/total_functional_programming/jucs_10_07_0751_0768_turner.pdf) | JUCS 04 | D.A. Turner | Up to not including Section 3.2 | Jeff | Something valuable
 | Nov 25 | [Gradual Typing for Functional Languages](http://ecee.colorado.edu/~siek/pubs/pubs/2006/siek06:_gradual.pdf) | Scheme and Functional Programming |Jeremy G. Siek, Walid Taha | Whole Paper | Prashant | 
 | Nov 18 | [Out of the Tar Pit](http://curtclifton.net/papers/MoseleyMarks06a.pdf) | | Ben Moseley, Peter Marks | Sections: 1 4 5.2 7 | Ghadeer
 | Oct 28 | [StateCharts: A Visual Formalism for complex systems](https://www.inf.ed.ac.uk/teaching/courses/seoc/2005_2006/resources/statecharts.pdf) | | David Harel | Sections 1-3 (inclusive) | Alex
