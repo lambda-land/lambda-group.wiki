@@ -81,3 +81,4 @@ This page collects papers that we may want to read in future reading groups.
 * [Deriving Via](https://www.kosmikus.org/DerivingVia/deriving-via-paper.pdf)
    - It's on GHC's new "deriving via" feature, which is a super elegant solution to making Haskell's type class deriving mechanism extensible, without requiring anything yucky like Template Haskell or generic programming.
 * [Type Safe Observable Sharing in Haskell](http://ku-fpg.github.io/files/Gill-09-TypeSafeReification.pdf)
+* [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf)
