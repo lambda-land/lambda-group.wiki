@@ -82,3 +82,5 @@ This page collects papers that we may want to read in future reading groups.
    - It's on GHC's new "deriving via" feature, which is a super elegant solution to making Haskell's type class deriving mechanism extensible, without requiring anything yucky like Template Haskell or generic programming.
 * [Type Safe Observable Sharing in Haskell](http://ku-fpg.github.io/files/Gill-09-TypeSafeReification.pdf)
 * [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf)
+* [Incorrectness Logic](https://dl.acm.org/doi/pdf/10.1145/3371078?download=true)
+    - We typically design type systems around what is correct....but what if we designed around what is incorrect?
