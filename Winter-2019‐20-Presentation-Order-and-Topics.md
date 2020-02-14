@@ -9,6 +9,8 @@
 | Feb 19 | Jeff |
 | Feb 26 | Fariba |
 | Mar 4 | Ghadeer |
+| Mar 11 | ? |
+
 
 ### Topics
   - Gradual Typing
