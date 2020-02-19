@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| Feb 19th | [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf) | Haskell | Matt Noonan | Whole Paper | Jeff | |
+| Feb 19th | [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf) | Haskell | Matt Noonan | Whole Paper | Jeff | Something Valuable |
 | Feb 12th | [The Polyadic pi-calculus: a Tutorial](http://www.lix.polytechnique.fr/~fvalenci/papers/intro-ppi.pdf) | | Robin Milner | Up to, and including Section 3.1 | Prashant | Must Read |
 | Feb 5th | [Language-Integrated Provenance by Trace Analysis](https://dl.acm.org/doi/pdf/10.1145/3315507.3330198?download=true) | DBPL '19 | Stefan Fehrenbach, James Cheney | Up to, and including Section 4 | Divya | Meh |
 | Jan 29th | [Visualization by Example](https://dl.acm.org/doi/pdf/10.1145/3371117?download=true) | POPL 2020 | ChengLong Wang, Yu Feng, Rastislav Bodik, Alvin Cheung, Isil Dillig | Up to Section 4, not including | Kai | Meh |
