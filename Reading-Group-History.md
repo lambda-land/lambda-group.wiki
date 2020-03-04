@@ -3,6 +3,7 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Mar 4th | [Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf) | POPL 2020 | Peter W. O'Hearn | Sections 1-4 Inc. | Parisa | Something Valuable
 | Feb 26th | [On the expressive power of languages](https://www.youtube.com/watch?v=43XaZEn2aLc) | Papers We Love | | Video | Jeff | Something Valuable
 | Feb 19th | [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf) | Haskell | Matt Noonan | Whole Paper | Jeff | Something Valuable |
 | Feb 12th | [The Polyadic pi-calculus: a Tutorial](http://www.lix.polytechnique.fr/~fvalenci/papers/intro-ppi.pdf) | | Robin Milner | Up to, and including Section 3.1 | Prashant | Must Read |
