@@ -1,1 +1,1 @@
- * [[Reading Group]] -- meets weekly on Wednesday 2 - 3 pm, KEC 3057
+ * [[Reading Group]] -- meets weekly on Friday 1 - 2 pm, remotely on [Zoom](https://oregonstate.zoom.us/j/534820468 )
