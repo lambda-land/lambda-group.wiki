@@ -3,6 +3,9 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli |  | Alex |  |
+| Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli |  | Jack |  |
+| Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Section 1 to 3 (inclusive) | Divya |  |
 | Mar 11th | [Monad Transformers and Modular Algebraic Effects](https://www.fceia.unr.edu.ar/~mauro/pubs/haskell2019.pdf) | Haskell Symposium 2019 | Shrivers, Pirog, Wu, Jaskelioff | 1-3 Inc. | Ghadeer | Something Valuable |
 | Mar 4th | [Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf) | POPL 2020 | Peter W. O'Hearn | Sections 1-4 Inc. | Parisa | Waste of time
 | Feb 26th | [On the expressive power of languages](https://www.youtube.com/watch?v=43XaZEn2aLc) | Papers We Love | | Video | Jeff | Something Valuable
