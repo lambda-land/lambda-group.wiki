@@ -84,6 +84,8 @@ This page collects papers that we may want to read in future reading groups.
 * [Ghosts of Departed Proofs](https://kataskeue.com/gdp.pdf)
 * [Incorrectness Logic](https://dl.acm.org/doi/pdf/10.1145/3371078?download=true)
     - We typically design type systems around what is correct....but what if we designed around what is incorrect?
+* [RustBelt: Securing the Foundations of the Rust Programming Language](https://plv.mpi-sws.org/rustbelt/popl18/paper.pdf)
+    - From POPL 2018. This paper was mentioned during topics discussion Spring 2020 (and Rust is interesting).
 
 ## Must Reads
  * [On the expressive power of programming languages](https://dl.acm.org/doi/10.5555/138490.138493)
