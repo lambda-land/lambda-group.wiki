@@ -1,14 +1,14 @@
 _italicized text should be erased or filled in for your email_
 
-Hi everyone,
+Hi Everyone,
 
 This week we'll be reading _your-paper_. Here are the details:
 
 **What**: _title of your paper as a hyperlink to the paper_  
-**Where**: KEC 3057  
-**When**: 2 - 3 pm  
+**Where**: https://oregonstate.zoom.us/j/534820468   
+**When**: Friday, 1 - 2 pm  
 **Why**: _brief 1-2 sentences on why you picked the paper_  
-**Next Person**: _lookup the next person in line [here](https://github.com/lambda-land/lambda-group/wiki/Fall-2019%E2%80%9020-Presentation-Order-and-Topics)_
+**Next Person**: _lookup the next person in line [here](https://github.com/lambda-land/lambda-group/wiki/Spring-2020-Presentation-Order-and-Topics)_
 
 See you then!
 
