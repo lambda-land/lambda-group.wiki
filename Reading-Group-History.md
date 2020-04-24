@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 6 to 9 (inclusive) | Alex |  |
+| Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 6 to 9 (inclusive) | Alex | Must Read |
 | Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 4 & 5 | Jack | - |
 | Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Section 1 to 3 (inclusive) | Divya | - |
 | Mar 11th | [Monad Transformers and Modular Algebraic Effects](https://www.fceia.unr.edu.ar/~mauro/pubs/haskell2019.pdf) | Haskell Symposium 2019 | Shrivers, Pirog, Wu, Jaskelioff | 1-3 Inc. | Ghadeer | Something Valuable |
