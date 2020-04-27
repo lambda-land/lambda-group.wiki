@@ -3,10 +3,10 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | Sections 1 to 4 (inclusive) | Prashant |  |
-| Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 6 to 9 (inclusive) | Alex | Must Read |
-| Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 4 & 5 | Jack | - |
-| Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Section 1 to 3 (inclusive) | Divya | - |
+| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | § 1-4 Inc. | Prashant | ? |
+| Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 6-9 Inc. | Alex | Must Read |
+| Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 4 & 5 | Jack | - |
+| Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 1-3 Inc. | Divya | - |
 | Mar 11th | [Monad Transformers and Modular Algebraic Effects](https://www.fceia.unr.edu.ar/~mauro/pubs/haskell2019.pdf) | Haskell Symposium 2019 | Shrivers, Pirog, Wu, Jaskelioff | 1-3 Inc. | Ghadeer | Something Valuable |
 | Mar 4th | [Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf) | POPL 2020 | Peter W. O'Hearn | Sections 1-4 Inc. | Parisa | Waste of time
 | Feb 26th | [On the expressive power of languages](https://www.youtube.com/watch?v=43XaZEn2aLc) | Papers We Love | | Video | Jeff | Something Valuable
