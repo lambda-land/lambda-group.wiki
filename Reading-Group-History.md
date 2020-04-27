@@ -1,9 +1,9 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of time_, _Meh_, _Something valuable_, _Must read_
 ### 2019-2020
-| Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader | Rating | 
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) |  | Erik Meijer, Maarten Fokkinga, Ross Paterson | Sections 1 to 4 (inclusive) | Prashant |  |
+| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | Sections 1 to 4 (inclusive) | Prashant |  |
 | Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 6 to 9 (inclusive) | Alex | Must Read |
 | Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Sections 4 & 5 | Jack | - |
 | Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | Section 1 to 3 (inclusive) | Divya | - |
@@ -25,7 +25,7 @@
 | Oct 07 | [A prettier printer](https://homepages.inf.ed.ac.uk/wadler/papers/prettier/prettier.pdf) | |  Phillip Wadler | Whole Paper | Daniel | Must read
 
 ### 2018-2019
-| Date | Title &nbsp; &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
+| Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Jun 19 | The Cambridge handbook of computing education research (CHofCEdR) | |  | Ch 0, 1 | Parisa
 | Jun 26 | CHofCEdR | |  | Ch 12 up to and not including 12.3.5 | Ameya
@@ -67,7 +67,7 @@
 
 
 ### 2017-2018
-| Date | Title &nbsp; &nbsp; &nbsp; | Journal/Conference | Authors | Selection | Leader |
+| Date | Title | Journal/Conference | Authors | Selection | Leader |
 | ---- | ----- | ------------------ | ------- | --------- | ------ |
 | Summer 2018| [Software Foundations](https://softwarefoundations.cis.upenn.edu/) | | | | Volume 1 | | 
 | May 30 | How to write a financial contract | | Simon Peyton Jones, Jean-Marc Eber | Whole paper | Jeff |
