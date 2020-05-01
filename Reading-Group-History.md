@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | § 1-4 Inc. | Prashant | ? |
+| May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | § 1-4 Inc. | Prashant | Something Valuable |
 | Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 6-9 Inc. | Alex | Must Read |
 | Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 4 & 5 | Jack | - |
 | Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 1-3 Inc. | Divya | - |
