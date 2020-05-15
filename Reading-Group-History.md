@@ -3,6 +3,7 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| May 22nd | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, August-September 1993 | Philip Wadler | § 4-6 Inc. | Kai | - 
 | May 15th | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, August-September 1993 | Philip Wadler | § 1-3 Inc. | Daniel | - 
 | May 8th | [Game Semantics](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/abramsky-mccusker-game-semantics.pdf) | Proceedings of the NATO ASI on Computational Logic. July 29 – August 10, 1997 | Samson Abramsky, Guy McCusker | § 2 | Fariba | Something Valuable
 | May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. August 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | § 1-4 Inc. | Prashant | Something Valuable |
