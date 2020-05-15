@@ -23,6 +23,8 @@
 #### Other Topics:
   1. Functional Programming
   2. Interesting papers from own research
+  3. Linear Logic
+  4. Static Analysis
 
 - People
   - Prashant
