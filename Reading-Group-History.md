@@ -1,5 +1,5 @@
 **See also:** [[Papers to Read]]  
-**Rating System** (one of): _Waste of time_, _Meh_, _Something Valuable_, _Must Read_
+**Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
