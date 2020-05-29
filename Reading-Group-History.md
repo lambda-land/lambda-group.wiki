@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| May 29th | [A Formal Semantics of SQL Queries, Its Validation, and Applications](http://www.vldb.org/pvldb/vol11/p27-guagliardo.pdf) | 44th International Conference on Very Large Data Bases (VLDB), Aug 2018 | Paolo Guagliardo and Leonid Libkin | § 1-3 Inc. | Parisa | ? 
+| May 29th | [A Formal Semantics of SQL Queries, Its Validation, and Applications](http://www.vldb.org/pvldb/vol11/p27-guagliardo.pdf) | 44th International Conference on Very Large Data Bases (VLDB), Aug 2018 | Paolo Guagliardo and Leonid Libkin | § 1-3 Inc. | Parisa | Meh 
 | May 22nd | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, Aug-Sept 1993 | Philip Wadler | § 4-6 Inc. | Kai | Must Read 
 | May 15th | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, Aug-Sept 1993 | Philip Wadler | § 1-3 Inc. | Daniel | - 
 | May 8th | [Game Semantics](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/abramsky-mccusker-game-semantics.pdf) | Proceedings of the NATO ASI on Computational Logic. July 29 – Aug 10, 1997 | Samson Abramsky, Guy McCusker | § 2 | Fariba | Something Valuable
