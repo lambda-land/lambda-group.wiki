@@ -1,13 +1,13 @@
 ## Lambda Reading Group
-### Spring 2020 Meetings:
+### Summer 2020 Meetings:
 #### When?
-- Weekly on Fridays, 1-2 pm
+- Weekly on Fridays, 2-3 pm
 
 #### Where?
-- Remotely on [Zoom](https://oregonstate.zoom.us/j/534820468) (ID: 534-820-468)
+- Remotely on [Zoom](https://oregonstate.zoom.us/j/98000273814) (ID: 980-0027-3814)
 
 #### Helpful Links
-- [[Spring 2020 Presentation Order and Topics]]
+- [[Summer 2020 Presentation Order and Topics]]
 - [[Reading Group History]]
 - [[Reading Group Email Template]]
 - [[Papers to Read]]
