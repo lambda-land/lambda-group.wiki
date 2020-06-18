@@ -5,10 +5,10 @@ Hi Everyone,
 This week we'll be reading _your-paper_. Here are the details:
 
 **What**: _title of your paper as a hyperlink to the paper_  
-**Where**: https://oregonstate.zoom.us/j/534820468   
-**When**: Friday, 1 - 2 pm  
+**Where**: https://oregonstate.zoom.us/j/98000273814
+**When**: Friday, 2 - 3 pm  
 **Why**: _brief 1-2 sentences on why you picked the paper_  
-**Next Person**: _lookup the next person in line [here](https://github.com/lambda-land/lambda-group/wiki/Spring-2020-Presentation-Order-and-Topics)_
+**Next Person**: _lookup the next person in line [here](https://github.com/lambda-land/lambda-group/wiki/Summer-2020-Presentation-Order-and-Topics)_
 
 See you then!
 
