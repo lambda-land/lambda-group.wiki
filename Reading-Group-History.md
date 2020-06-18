@@ -3,13 +3,15 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Summer 2020 | [Programming Language Foundations](https://softwarefoundations.cis.upenn.edu/plf-current/index.html) | - | - | - | - | - 
+| Jun 5th | [Static Program Analysis](https://cs.au.dk/~amoeller/spa/) | - | Møller and Schwartzbach | Chapter 1 | Eric | - 
 | May 29th | [A Formal Semantics of SQL Queries, Its Validation, and Applications](http://www.vldb.org/pvldb/vol11/p27-guagliardo.pdf) | 44th International Conference on Very Large Data Bases (VLDB), Aug 2018 | Paolo Guagliardo and Leonid Libkin | § 1-3 Inc. | Parisa | Meh 
 | May 22nd | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, Aug-Sept 1993 | Philip Wadler | § 4-6 Inc. | Kai | Must Read 
 | May 15th | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, Aug-Sept 1993 | Philip Wadler | § 1-3 Inc. | Daniel | - 
 | May 8th | [Game Semantics](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/abramsky-mccusker-game-semantics.pdf) | Proceedings of the NATO ASI on Computational Logic. July 29 – Aug 10, 1997 | Samson Abramsky, Guy McCusker | § 2 | Fariba | Something Valuable
 | May 1st | [Functional Programming with Bananas, Lenses, Envelopes and Barbed Wire](https://maartenfokkinga.github.io/utwente/mmf91m.pdf) | Functional Programming Languages and Computer Architecture: 5th ACM Conference. Aug 26-30, 1991 Proceedings | Erik Meijer, Maarten Fokkinga, Ross Paterson | § 1-4 Inc. | Prashant | Something Valuable |
 | Apr 24th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 6-9 Inc. | Alex | Must Read |
-| Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 4 & 5 | Jack | - |
+| Apr 17th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 4 & 5 | Jack B | - |
 | Apr 10th | [Type Systems](http://lucacardelli.name/Papers/TypeSystems.pdf) | Handbook of Computer Science and Engineering, 2nd Edition, 2004 | Luca Cardelli | § 1-3 Inc. | Divya | - |
 | Mar 11th | [Monad Transformers and Modular Algebraic Effects](https://www.fceia.unr.edu.ar/~mauro/pubs/haskell2019.pdf) | Haskell Symposium 2019 | Shrivers, Pirog, Wu, Jaskelioff | 1-3 Inc. | Ghadeer | Something Valuable |
 | Mar 4th | [Incorrectness Logic](http://www0.cs.ucl.ac.uk/staff/p.ohearn/papers/IncorrectnessLogic.pdf) | POPL 2020 | Peter W. O'Hearn | Sections 1-4 Inc. | Parisa | Waste of time
