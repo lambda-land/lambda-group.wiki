@@ -90,3 +90,137 @@ This page collects papers that we may want to read in future reading groups.
 ## Must Reads
  * [On the expressive power of programming languages](https://dl.acm.org/doi/10.5555/138490.138493)
  * [Types as Abstract Interpretations](https://www.irif.fr/~mellies/mpri/mpri-ens/articles/cousot-types-as-abstract-interpretations.pdf)
+ * [Polymorphic Effect Systems](https://dl.acm.org/doi/10.1145/73560.73564)
+
+# Selected Papers by Topic:
+
+-   Multiple Inheritance
+    -   [Cardelli, Wegner: Understanding types, data abstractions, and polymorphism](https://dl.acm.org/doi/10.1145/6041.6042)
+    
+    -   [Liskov: A Behavorial notion of subtyping](https://dl.acm.org/doi/10.1145/197320.197383)
+    
+    -   [Cook, Hill and Canning: Inheritance is not subtyping](https://dl.acm.org/doi/10.1145/96709.96721)
+
+-   Information Hiding
+    -   [Parnas: criteria to be used in decomposing systems](https://dl.acm.org/doi/10.1145/361598.361623)
+    
+    -   [Ostermann, Giarrusso, Kastner, Rendel: Revisiting information hiding](https://www.cs.cmu.edu/~ckaestne/pdf/ecoop11.pdf)
+    
+    -   [Findler and Flatt: Modular OOP with units and Mixins](https://dl.acm.org/doi/10.1145/291251.289432)
+
+-   Lazy Evaluation
+    -   [Ariola, Felleisen: The call-by-need lambda calculus](https://dl.acm.org/doi/10.1017/S0956796897002724)
+    
+    -   [Wadsworth: Semantics and pragmatics of lambda-calculus](https://www.semanticscholar.org/paper/Semantics-and-pragmatics-of-lambda-calculus-Wadsworth/8a45926a6e2669c68c05ce8e1fc154344359a692)
+    
+    -   [Peyton Jones: Implementation of Functional Programming languages](https://www.microsoft.com/en-us/research/publication/the-implementation-of-functional-programming-languages/)
+    
+    -   [Peyton Jones: Spineless Tagless G-machine](https://www.dcc.fc.up.pt/~pbv/aulas/linguagens/peytonjones92implementing.pdf)
+
+-   Objects
+    -   [Cook: On understanding data abstraction, revisited](https://dl.acm.org/doi/10.1145/1639949.1640133)
+    
+    -   [Cardelli, Wegner: Understanding types, data abstractions, and polymorphism](https://dl.acm.org/doi/10.1145/6041.6042)
+    
+    -   [Liskov and Zilles: Programming with abstract data types](https://dl.acm.org/doi/10.1145/942572.807045)
+    
+    -   [Nygaard and Dahl: The development of the Simula Languages](https://link.springer.com/book/10.1007/978-1-4419-8598-9)
+
+-   Operator Overloading
+    -   [Cardelli, Wegner: Understanding types, data abstractions, and polymorphism](https://dl.acm.org/doi/10.1145/6041.6042)
+    
+    -   [Oliveira and Cook: Extensibility for the Masses](https://dl.acm.org/doi/10.1145/291251.289432)
+    
+    -   [Synthesizing Object-Oriented and Functional Design to promote Re-use](https://dl.acm.org/doi/10.5555/646155.679709)
+    
+    -   [Clifton et al: MultiJava: modular open classes and symmetric multiple dispatch for Java](https://dl.acm.org/doi/10.1145/354222.353181)
+
+-   Generics
+    -   [Oliveira and Cook: Extensibility for the Masses](https://dl.acm.org/doi/10.1145/291251.289432)
+    
+    -   [Synthesizing Object-Oriented and Functional Design to promote Re-use](https://dl.acm.org/doi/10.5555/646155.679709)
+    
+    -   [Wadler, Odersky, Stoutamire, Bracha: Adding Genericity to the Java Programming Language](http://homepages.inf.ed.ac.uk/wadler/gj/)
+
+-   Reflection and Meta-Programming
+    -   [Cantwell: Procedural reflection in programming languages](https://dspace.mit.edu/handle/1721.1/15961)
+    
+    -   [Demers and Malenfant: Reflection in logic, functional and object oriented programming: a Short comparative study](https://www-master.ufr-info-p6.jussieu.fr/2007/Ajouts/Master_esj20_2007_2008/IMG/pdf/malenfant-ijcai95.pdf)
+    
+    -   [Mcllroy: Macro instruction extensions of compiler languages](https://dl.acm.org/doi/10.1145/367177.367223)
+    
+    -   The term <span class="underline">homoicity</span> comes from: [Mooers et al: Programming languanges for non-numeric processing: TRAC, a text handling language](https://dl.acm.org/doi/10.1145/800197.806048)
+    
+    -   [McCarthy: Recursive Functions of Symbolic Expressions and Their Computations by Machine, Part 1](http://www-formal.stanford.edu/jmc/recursive.pdf)
+    
+    -   [Maes: Concepts and experiments in computational reflection](https://dl.acm.org/doi/10.1145/38807.38821)
+    
+    -   [Chiba: Load-Time Structural Reflection in Java](https://dl.acm.org/doi/10.5555/646157.679856)
+
+-   Type Inference
+    -   [Damas and Milner: Principle type-schemes for functional programs](https://dl.acm.org/doi/10.1145/582153.582176)
+    
+    -   [Milner: A thoery of type polymorphism in programming](https://www.sciencedirect.com/science/article/pii/0022000078900144)
+    
+    -   [Palsberg, Shwartzbach: Object-oriented type inference](https://dl.acm.org/doi/10.1145/117954.117965)
+    
+    -   [Pottier: A Framework for Type inference with Subtyping](https://dl.acm.org/doi/10.5555/101856.101865)
+    
+    -   Type inference in Languages with subtyping (like most OOP) is problematic, see:
+        -   [Pierce: Bounded quantification is undecidable](https://dl.acm.org/doi/10.1145/143165.143228)
+        
+        -   [Curien, Ghelli: Coherence of subsumption](https://dl.acm.org/doi/10.5555/101856.101865)
+
+-   Modules
+    -   [Findler and Flatt: Modular OOP with units and Mixins](https://dl.acm.org/doi/10.1145/291251.289432)
+    
+    -   [Parnas: criteria to be used in decomposing systems](https://dl.acm.org/doi/10.1145/361598.361623)
+    
+    -   (Book), Peirce: Advanced Topics in Programming Languages (See Chapter 8)
+    
+    -   [Ostermann, Giarrusso, Kastner, Rendel: Revisiting information hiding](https://www.cs.cmu.edu/~ckaestne/pdf/ecoop11.pdf)
+    
+    -   [Strnisa et al: The java module system: core design and semantic definition](https://dl.acm.org/doi/10.1145/1297027.1297064)
+
+-   Substructural Type Systems and Memory Safety (linear types, affine types)
+    -   Garbage Collection
+        -   Invented in LISP: [McCarthy: Recursive Functions of Symbolic Expressions and Their Computations by Machine, Part 1](http://www-formal.stanford.edu/jmc/recursive.pdf)
+        
+        -   [Wilson: Uniprocessor garbage collection techniques](https://dl.acm.org/doi/10.5555/645648.664824)
+        
+        -   See also: [Stefanovic et al: Older-first garbage collection in practice](https://dl.acm.org/doi/10.1145/773146.773042)
+        
+        -   and: [Detlefs et al: Garbage-first garbage collection](https://dl.acm.org/doi/10.1145/1029873.1029879)
+    
+    -   Linear and Affine Types
+        -   [Wadler: Linear types can change the world!](http://citeseerx.ist.psu.edu/viewdoc/summary?doi=10.1.1.31.5002)
+        
+        -   [Tov, Pucella: Practical affine types](https://dl.acm.org/doi/10.1145/1925844.1926436)
+
+-   Session Types (&pi; calculus) and Concurrent programming
+    -   [Dezani-ciancaglini and De'Liguro: Sessions and Session Types: An Overview](https://www.researchgate.net/publication/225835882_Sessions_and_Session_Types_An_Overview)
+    
+    -   [Gay et al: Modular session types for distributed OOP](https://dl.acm.org/doi/10.1145/1706299.1706335)
+    
+    -   [Milner: The Polyadic pi-Calculus: A Tutorial](https://www.lfcs.inf.ed.ac.uk/reports/91/ECS-LFCS-91-180/)
+    
+    -   [Dijkstra: Solution of a problem in concurrent programming control](https://dl.acm.org/doi/10.1145/365559.365617)
+    
+    -   [Hewitt et al: A universal modular ACTOR formalism for artificial intelligence](https://dl.acm.org/doi/10.5555/1624775.1624804)
+
+-   Lambdas and closures, in OOP languages
+    -   Fundamentals:
+        -   Anonymous functions: [McCarthy: Recursive Functions of Symbolic Expressions and Their Computations by Machine, Part 1](http://www-formal.stanford.edu/jmc/recursive.pdf)
+        
+        -   Closures: [Landin: The mechanical evaluation of expressions](https://www.cs.cmu.edu/afs/cs/user/crary/www/819-f09/Landin64.pdf)
+    
+    -   Lambdas have been around since 1958 (LISP), Java got lambdas in 2014, Other papers of interest:
+        -   [(Article) Bracha et al: Closures for the Java Programming Language](http://www.javac.info/closures-v05.html)
+        
+        -   [Cross the Gap from Imperative to Functional Programming through Refactoring](http://dig.cs.illinois.edu/papers/lambdaRefactoring.pdf)
+        
+        -   [Khatchadourian: An Empirical Study on the Use and Misuse of Java 8 Streams](https://academicworks.cuny.edu/hc_pubs/613/)
+        
+        -   [Khatchadourian: Safe automated refactoring for intelligent parallelization of Java 8 Streams](https://dl.acm.org/doi/10.1109/ICSE.2019.00072)
+        
+        -   [Mazinanian, Ketkar, Tsantalis, Dig: Understanding the use of lambda expressions in Java](https://dl.acm.org/doi/10.1145/3133909)
