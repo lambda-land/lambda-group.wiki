@@ -15,7 +15,7 @@
 | Sep 11 | ??? |
 
 ### Topics
-#### [Programming Language Foundations](https://softwarefoundations.cis.upenn.edu/plf-current/index.html)
+  1. 
 
 #### Other Topics:
   1. TBD
