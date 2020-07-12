@@ -1,10 +1,10 @@
 ### Schedule
 | Date | Person |
 |------|--------|
-| Jun 26 | Jack |
-| Jul 03 | ??? |
-| Jul 10 | ??? |
-| Jul 17 | ??? |
+| Jun 26 | - |
+| Jul 03 | - |
+| Jul 10 | - |
+| Jul 17 | - |
 | Jul 24 | ??? |
 | Jul 31 | ??? |
 | Aug 07 | ??? |
