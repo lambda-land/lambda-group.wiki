@@ -3,7 +3,7 @@
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
-| Summer 2020 | [Programming Language Foundations](https://softwarefoundations.cis.upenn.edu/plf-current/index.html) | - | - | - | - | - 
+| Summer 2020 | - | - | - | - | - | - 
 | Jun 5th | [Static Program Analysis](https://cs.au.dk/~amoeller/spa/) | - | Møller and Schwartzbach | Chapter 1 | Eric | - 
 | May 29th | [A Formal Semantics of SQL Queries, Its Validation, and Applications](http://www.vldb.org/pvldb/vol11/p27-guagliardo.pdf) | 44th International Conference on Very Large Data Bases (VLDB), Aug 2018 | Paolo Guagliardo and Leonid Libkin | § 1-3 Inc. | Parisa | Meh 
 | May 22nd | [A Taste of Linear Logic](https://homepages.inf.ed.ac.uk/wadler/papers/lineartaste/lineartaste-revised.pdf) | Revised from Lecture, Mathematical Foundations  of  Computer  Science, Aug-Sept 1993 | Philip Wadler | § 4-6 Inc. | Kai | Must Read 
