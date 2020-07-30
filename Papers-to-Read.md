@@ -86,6 +86,7 @@ This page collects papers that we may want to read in future reading groups.
     - We typically design type systems around what is correct....but what if we designed around what is incorrect?
 * [RustBelt: Securing the Foundations of the Rust Programming Language](https://plv.mpi-sws.org/rustbelt/popl18/paper.pdf)
     - From POPL 2018. This paper was mentioned during topics discussion Spring 2020 (and Rust is interesting).
+* [A fully concurrent garbage collector for functional programs on multicore processors](https://dl.acm.org/doi/10.1145/3022670.2951944)
 
 ## Must Reads
  * [On the expressive power of programming languages](https://dl.acm.org/doi/10.5555/138490.138493)
