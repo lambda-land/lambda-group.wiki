@@ -5,7 +5,7 @@ Hi Everyone,
 This week we'll be reading _your-paper_. Here are the details:
 
 **What**: _title of your paper as a hyperlink to the paper_  
-**Where**: https://oregonstate.zoom.us/j/99257286619 _(please include the password in this link if you can)_.
+**Where**: https://oregonstate.zoom.us/j/99257286619 _(please include the password in this link if you can)_.  
 **When**: Wednesday, 2 - 3 pm  
 **Why**: _brief 1-2 sentences on why you picked the paper_  
 **Next Person**: _lookup the next person in line [here](https://github.com/lambda-land/lambda-group/wiki/Fall-2020-Presentation-Order-and-Topics)_
