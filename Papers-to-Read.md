@@ -226,3 +226,9 @@ This page collects papers that we may want to read in future reading groups.
         -   [Khatchadourian: Safe automated refactoring for intelligent parallelization of Java 8 Streams](https://dl.acm.org/doi/10.1109/ICSE.2019.00072)
         
         -   [Mazinanian, Ketkar, Tsantalis, Dig: Understanding the use of lambda expressions in Java](https://dl.acm.org/doi/10.1145/3133909)
+
+## More Compiler papers
+  - [Dependently Typed Compilers don't go Wrong](http://www.cs.nott.ac.uk/~pszgmh/bib.html#well-typed)
+  - [Calculating Correct Compilers](http://www.cs.nott.ac.uk/~pszgmh/bib.html#ccc)
+  - [Theorem proving for all: Equational Reasoning in Liquid Haskell](http://www.cs.nott.ac.uk/~pszgmh/bib.html#forall)
+  - [Compiling a 50 year journey](http://www.cs.nott.ac.uk/~pszgmh/bib.html#fifty)
