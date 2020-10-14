@@ -1,5 +1,14 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
+### 2020-2021
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
+| ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Oct 14 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 1.2.2-1.2.4 Inc. | Ameya | - |
+| Oct 7 | Handbook of Epistemic Logic + Epistemic Logic and Epistemology | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi + Wesley H. Holliday | § 1.2.1 + § 1-5 Inc. | Divya | - |
+| Sep 30 | [Modal Logic](https://plato.stanford.edu/entries/logic-modal/) | Stanford Encyclopedia of Philosophy | - | § 1-8 Inc. | Jeff | - |
+| Sep 23 | [Modal Logic](https://plato.stanford.edu/entries/logic-modal/) | Stanford Encyclopedia of Philosophy | - | § 1-8 Inc. | Daniel | - |
+
+
 ### 2019-2020
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
