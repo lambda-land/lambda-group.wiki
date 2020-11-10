@@ -3,6 +3,9 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Nov 4 |  Backtracking, Interleaving, and Terminating Monad Transformers | ICFP '05 | Oleg E Kiselyov, Chung-chieh Shan, Daniel Paul Friedman, Amr Sabry | § 1-5 Inc. | Kai | Something Valuable |
+| Oct 28 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 3.2.1-3.3.1 Inc. | Jack B. | - |
+| Oct 21 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 2.1-2.2.3 Inc. | Claire | - |
 | Oct 14 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 1.2.2-1.2.4 Inc. | Ameya | - |
 | Oct 7 | Handbook of Epistemic Logic + Epistemic Logic and Epistemology | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi + Wesley H. Holliday | § 1.2.1 + § 1-5 Inc. | Divya | - |
 | Sep 30 | [Modal Logic](https://plato.stanford.edu/entries/logic-modal/) | Stanford Encyclopedia of Philosophy | - | § 1-8 Inc. | Jeff | - |
