@@ -8,10 +8,10 @@
 | Oct 21 | Claire |
 | Oct 28 | Jack B. |
 | Nov 04 | Kai |
-| Nov 11 | Prashant |
-| Nov 18 | Alex |
-| Nov 25 | Jack P. |
-| Dec 2 | Ben |
+| Nov 11 | (Veterans Day) |
+| Nov 18 | Prashant |
+| Nov 25 | Alex |
+| Dec 2 | Jack P. |
 
 ### Topics
 The topics at the moment are not strictly defined; you are encouraged to suggest a paper that you're interested in. Here are some ideas for topics generated from our first meeting:
