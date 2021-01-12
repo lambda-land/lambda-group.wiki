@@ -7,7 +7,7 @@
 - Remotely on [Zoom](https://oregonstate.zoom.us/j/99257286619) (ID: 992-5728-6619)
 
 #### Helpful Links
-- [[Fall 2020 Presentation Order and Topics]]
+- [[2020 2021 Presentation Order and Topics]]
 - [[Reading Group History]]
 - [[Reading Group Email Template]]
 - [[Papers to Read]]
