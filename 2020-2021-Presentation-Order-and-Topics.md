@@ -1,4 +1,6 @@
 ### Schedule
+
+#### Fall
 | Date | Person |
 |------|--------|
 | Sep 23 | Daniel |
@@ -12,6 +14,21 @@
 | Nov 18 | Prashant |
 | Nov 25 | Alex |
 | Dec 2 | Jack P. |
+
+#### Winter
+| Date | Person |
+|------|--------|
+| Jan 8  | Ben  |
+| Jan 15 | Alex |
+| Jan 22 | None (POPL!) |
+| Jan 29 | Jack B. |
+| Feb 5 | Divya |
+| Feb 12 | Prashant |
+| Feb 19 | Daniel |
+| Feb 26 | Jeff |
+| Mar 5 | Jack P. |
+| Mar 12 | TBD (POPL paper?)|
+
 
 ### Topics
 The topics at the moment are not strictly defined; you are encouraged to suggest a paper that you're interested in. Here are some ideas for topics generated from our first meeting:
