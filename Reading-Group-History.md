@@ -3,6 +3,11 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Jan 8 | Compositional explanation of types and algorithmic debugging of type errors | ICFP '01 | Olaf Chitil | All | Alex | - |
+| Jan 8 | On quantum lambda calculi: a foundational perspective | Math. Struct. in Comp. Science (2016) | Margherita Zorzi | § 1, 5-5.9 Inc. | Ben | - |
+| Dec 2 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 11.2-11.3.3 Inc. | Jack P. | - |
+| Nov 25 | Relational Programming inminiKanren: Techniques, Applications, and Implementations + miniKanren, Live and Untagged | Indiana University Thesis + ICFP '12 | William E. Byrd + William E. Byrd, Eric Holk, Daniel P. Friedman | § 1.1, 1.3, 1.4 + All | Alex | Something Valuable |
+| Nov 18 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 8.1-8.3 Inc. | Prashant | - |
 | Nov 4 |  Backtracking, Interleaving, and Terminating Monad Transformers | ICFP '05 | Oleg E Kiselyov, Chung-chieh Shan, Daniel Paul Friedman, Amr Sabry | § 1-5 Inc. | Kai | Something Valuable |
 | Oct 28 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 3.2.1-3.3.1 Inc. | Jack B. | - |
 | Oct 21 | Handbook of Epistemic Logic | - | Hans van Ditmarsch, Joseph Y. Halpern, Wiebe van der Hoek, Barteld Pieter Kooi | § 2.1-2.2.3 Inc. | Claire | - |
