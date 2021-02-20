@@ -3,6 +3,9 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| Feb 19 | Asynchronous Effects | POPL '21 | Danel Ahman, Matija Pretnar | § 1-5, except 3.3, 3.4, 4.3, 4.4 | Daniel | ??? |
+| Feb 12 | The Choice Calculus: A Formal Language of Variation | OSU Thesis | Eric Walkingshaw | § 3.1, 3.2.1, 3.2.2, 3.3.1, 3.3.2 | Prashant | Something Valuable |
+| Feb 5 | Type debugging with counter-factual type error messages using an existing type checker | Symposium on Implementation and Application of Functional Languages 2019 | Kanae Tsushima, Olaf Chitil, Joanna Sharrad | § 1-6 Inc. | Divya | Something Valuable |
 | Jan 29 | Unrestricted Pure Call-by-Value Recursion | ML '08 | Johan Nordlander, Magnus Carlsson, Andy J. Gill | § 1-5 Inc., 8 | Jack B. | Something Valuable |
 | Jan 15 | Compositional explanation of types and algorithmic debugging of type errors | ICFP '01 | Olaf Chitil | All | Alex | Something Valuable |
 | Jan 8 | On quantum lambda calculi: a foundational perspective | Math. Struct. in Comp. Science (2016) | Margherita Zorzi | § 1, 5-5.9 Inc. | Ben | Meh |
