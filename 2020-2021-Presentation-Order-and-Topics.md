@@ -27,7 +27,7 @@
 | Feb 19 | Daniel |
 | Feb 26 | Jeff |
 | Mar 5 | Jack P. |
-| Mar 12 | TBD (POPL paper?)|
+| Mar 12 | Iain? |
 
 
 ### Topics
