@@ -3,6 +3,11 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| April 16 | Lava: Hardware Design in Haskell | ACM SIGPLAN Notices '01 | Per Bjesse, Koen Claessen, Mary Sheeran, Satnam Singh | §1-3 | Prashant | Something Valuable |
+| April 9 | Introduction to generalized type systems | JFP '91 | Henk (Hendrik) Pieter Barendregt | §1-2 | Daniel| Meh |
+| Mar 12 | Algebraic Graphs with Class (Functional Pearl) | International Haskell Symposium '17 | Andrey Mokhov | §1-5 | Iain | Something Valuable |
+| Mar 5 | A Simple Logic of Functional Dependence | | Alexandru Baltag, Johan van Benthem | §1, 1.1, 3.1, 3.3, 3.4 | Jack P. | ??? |
+| Feb 26 | The mechanical evaluation of expressions | | P.J. Landin |  up to the "Evaluating with a digital computer" | Jeff | ??? |
 | Feb 19 | Asynchronous Effects | POPL '21 | Danel Ahman, Matija Pretnar | § 1-5, except 3.3, 3.4, 4.3, 4.4 | Daniel | ??? |
 | Feb 12 | The Choice Calculus: A Formal Language of Variation | OSU Thesis | Eric Walkingshaw | § 3.1, 3.2.1, 3.2.2, 3.3.1, 3.3.2 | Prashant | Something Valuable |
 | Feb 5 | Type debugging with counter-factual type error messages using an existing type checker | Symposium on Implementation and Application of Functional Languages 2019 | Kanae Tsushima, Olaf Chitil, Joanna Sharrad | § 1-6 Inc. | Divya | Something Valuable |
