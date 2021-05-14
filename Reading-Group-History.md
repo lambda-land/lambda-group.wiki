@@ -3,6 +3,7 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| May 14| A functional representation of data structures with a hole | POPL '98 | Yasuhiko Minamide | §1-4 | Jack P. | Meh | 
 | April 23| Polymorphic type inference and abstract data types | ACM Transactions on Programming Languages and Systems '94 | Konstantin Läufer, Martin Odersky | §1-4 | Jack B. | Something Valuable | 
 | April 16 | Lava: Hardware Design in Haskell | ACM SIGPLAN Notices '01 | Per Bjesse, Koen Claessen, Mary Sheeran, Satnam Singh | §1-3 | Prashant | Something Valuable |
 | April 9 | Introduction to generalized type systems | JFP '91 | Henk (Hendrik) Pieter Barendregt | §1-2 | Daniel| Meh |
