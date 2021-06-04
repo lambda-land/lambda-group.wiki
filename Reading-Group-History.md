@@ -3,6 +3,9 @@
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
+| June 4| Henk: a typed intermediate language | Workshop on Types and Compilation, 1997 | Simon Peyton Jones, Erik Meijer | Whole Paper | Divya | Must Read | 
+| May 28| In Search of Types | Onward! 2014 | Stephen Kell | §1-5, 9 | Alex | Something Valuable | 
+| May 21| Monads in Haskell and Category Theory | Bachelor's Thesis | Samuel Grahn | Pages 15-26 | Iain | Waste of Time | 
 | May 14| A functional representation of data structures with a hole | POPL '98 | Yasuhiko Minamide | §1-4 | Jack P. | Meh | 
 | April 23| Polymorphic type inference and abstract data types | ACM Transactions on Programming Languages and Systems '94 | Konstantin Läufer, Martin Odersky | §1-4 | Jack B. | Something Valuable | 
 | April 16 | Lava: Hardware Design in Haskell | ACM SIGPLAN Notices '01 | Per Bjesse, Koen Claessen, Mary Sheeran, Satnam Singh | §1-3 | Prashant | Something Valuable |
