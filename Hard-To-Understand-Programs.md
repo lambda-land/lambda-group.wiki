@@ -27,6 +27,12 @@ instance Castable Int Double where
 
 {-- Oh no! Some weird error about "undecidability" --}
 
+{--
+There is another error message I can't replicate but I see a lot. 
+It says something about: Cannot construct infinite type a ~ a' or something weird. 
+I still don't know what this means, but once I annotate my function, it almost always goes away.
+I have seen it a lot more recently in the recent GHCi versions.
+--}
 
 ```
 
