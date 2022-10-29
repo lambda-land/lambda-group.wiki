@@ -30,3 +30,5 @@ instance Castable Int Double where
 
 ```
 
+
+## Add your examples by editing the page
