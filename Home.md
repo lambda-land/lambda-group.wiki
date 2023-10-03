@@ -1,10 +1,10 @@
 ## Lambda Reading Group
-### Fall 2020 Meetings:
+### Fall 2023 Meetings:
 #### When?
-- Wednesdays, 2-3 pm
+- Tuesdays, 11am - 11:50am
 
 #### Where?
-- Remotely on [Zoom](https://oregonstate.zoom.us/j/99257286619) (ID: 992-5728-6619)
+- KEC 3057
 
 #### Helpful Links
 - [[2020 2021 Presentation Order and Topics]]
