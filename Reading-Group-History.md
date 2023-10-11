@@ -1,5 +1,11 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
+
+### 2023
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
+| ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 10 | Type Systems | ACM Computing Surveys, vol. 28 | Luca Cardelli | §1-3 | Ayushi | -
+
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
