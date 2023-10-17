@@ -4,7 +4,8 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Oct 10 | Type Systems | ACM Computing Surveys, vol. 28 | Luca Cardelli | §1-3 | Ayushi | -
+| Oct 17 | Type Systems | ACM Computing Surveys, vol. 28 | Luca Cardelli | §4-9 | Arnav | Must Read
+| Oct 10 | Type Systems | - | - | §1-3 | Ayushi | -
 
 ### 2020-2021
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
