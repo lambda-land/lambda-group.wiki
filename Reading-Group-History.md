@@ -4,6 +4,7 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 31 | Higher-Order Abstract Syntax | PLDI '88 | Frank Pfenning, Conal Elliott | Whole Paper | Chris | Something Valuable
 | Oct 24 | Why Functional Programming Matters | Research Topics in Functional Programming, 1990 | John Hughes | Whole Paper | Nate | Something Valuable
 | Oct 17 | Type Systems | ACM Computing Surveys, vol. 28 | Luca Cardelli | §4-9 | Arnav | Must Read
 | Oct 10 | Type Systems | - | - | §1-3 | Ayushi | -
