@@ -4,6 +4,7 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Nov 14 | In Search of Types | Onward! 2014 | Stephen Kell | Whole Paper | Ayushi | Something Valuable |
 | Nov 7 | Functional Images | *The Fun of Programming* (collection) | Conal Elliott | Whole Paper | Iain | Something Valuable
 | Oct 31 | Higher-Order Abstract Syntax | PLDI '88 | Frank Pfenning, Conal Elliott | Whole Paper | Chris | Something Valuable
 | Oct 24 | Why Functional Programming Matters | Research Topics in Functional Programming, 1990 | John Hughes | Whole Paper | Nate | Something Valuable
@@ -14,7 +15,7 @@
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating | 
 | ------ | ---------------- | ------------------ | ------- | --------- | ------ | ------- |
 | June 4| Henk: a typed intermediate language | Workshop on Types and Compilation, 1997 | Simon Peyton Jones, Erik Meijer | Whole Paper | Divya | Must Read | 
-| May 28| In Search of Types | Onward! 2014 | Stephen Kell | §1-5, 9 | Alex | Something Valuable | 
+| May 28| In Search of Types | Onward! 2014 | Stephen Kell | §1-5, 9 | Alex | Something Valuable |
 | May 21| Monads in Haskell and Category Theory | Bachelor's Thesis | Samuel Grahn | Pages 15-26 | Iain | Waste of Time | 
 | May 14| A functional representation of data structures with a hole | POPL '98 | Yasuhiko Minamide | §1-4 | Jack P. | Meh | 
 | April 23| Polymorphic type inference and abstract data types | ACM Transactions on Programming Languages and Systems '94 | Konstantin Läufer, Martin Odersky | §1-4 | Jack B. | Something Valuable | 
