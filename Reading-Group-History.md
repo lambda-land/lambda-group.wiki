@@ -4,6 +4,7 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Nov 21 | Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs | Communications of the ACM, August 1978 | John Backus | Whole Paper | Arnav | Must Read |
 | Nov 14 | In Search of Types | Onward! 2014 | Stephen Kell | Whole Paper | Ayushi | Something Valuable |
 | Nov 7 | Functional Images | *The Fun of Programming* (collection) | Conal Elliott | Whole Paper | Iain | Something Valuable
 | Oct 31 | Higher-Order Abstract Syntax | PLDI '88 | Frank Pfenning, Conal Elliott | Whole Paper | Chris | Something Valuable
