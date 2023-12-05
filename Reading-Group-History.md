@@ -4,7 +4,8 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Nov 28 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §1-3 | Nate | -
+| Dec 5 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §4-6 | Chris | Must Read
+| Nov 28 | A Taste of Linear Logic | - | - | §1-3 | Nate | -
 | Nov 21 | Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs | Communications of the ACM, August 1978 | John Backus | Whole Paper | Arnav | Must Read |
 | Nov 14 | In Search of Types | Onward! 2014 | Stephen Kell | Whole Paper | Ayushi | Something Valuable |
 | Nov 7 | Functional Images | *The Fun of Programming* (collection) | Conal Elliott | Whole Paper | Iain | Something Valuable
