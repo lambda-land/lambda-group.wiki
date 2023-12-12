@@ -4,6 +4,7 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Mar 12 | Algebraic Graphs with Class (Functional Pearl) | International Haskell Symposium '17 | Andrey Mokhov | §1-4 | Iain | Something Valuable |
 | Dec 5 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §4-6 | Chris | Must Read
 | Nov 28 | A Taste of Linear Logic | - | - | §1-3 | Nate | -
 | Nov 21 | Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs | Communications of the ACM, August 1978 | John Backus | Whole Paper | Arnav | Must Read |
