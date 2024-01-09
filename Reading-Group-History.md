@@ -1,6 +1,11 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
 
+### 2024
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
+| ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Jan 9 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Ayushi | Must Read |
+
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
