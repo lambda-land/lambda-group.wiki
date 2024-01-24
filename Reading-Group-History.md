@@ -4,18 +4,19 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Jan 9 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Ayushi | Must Read |
+| Jan 23 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-3 | Arnav | Must Read |
+| Jan 9 | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-4 | Ayushi | - |
 
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
 | Mar 12 | Algebraic Graphs with Class (Functional Pearl) | International Haskell Symposium '17 | Andrey Mokhov | §1-4 | Iain | Something Valuable |
-| Dec 5 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §4-6 | Chris | Must Read
+| Dec 5 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §4-6 | Christine | Must Read
 | Nov 28 | A Taste of Linear Logic | - | - | §1-3 | Nate | -
 | Nov 21 | Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs | Communications of the ACM, August 1978 | John Backus | Whole Paper | Arnav | Must Read |
 | Nov 14 | In Search of Types | Onward! 2014 | Stephen Kell | Whole Paper | Ayushi | Something Valuable |
 | Nov 7 | Functional Images | *The Fun of Programming* (collection) | Conal Elliott | Whole Paper | Iain | Something Valuable
-| Oct 31 | Higher-Order Abstract Syntax | PLDI '88 | Frank Pfenning, Conal Elliott | Whole Paper | Chris | Something Valuable
+| Oct 31 | Higher-Order Abstract Syntax | PLDI '88 | Frank Pfenning, Conal Elliott | Whole Paper | Christine | Something Valuable
 | Oct 24 | Why Functional Programming Matters | Research Topics in Functional Programming, 1990 | John Hughes | Whole Paper | Nate | Something Valuable
 | Oct 17 | Type Systems | ACM Computing Surveys, vol. 28 | Luca Cardelli | §4-9 | Arnav | Must Read
 | Oct 10 | Type Systems | - | - | §1-3 | Ayushi | -
