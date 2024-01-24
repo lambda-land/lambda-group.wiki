@@ -1,5 +1,5 @@
 ## Lambda Reading Group
-### Fall 2023 Meetings:
+### Winter 2024 Meetings:
 #### When?
 - Tuesdays, 11am - 11:50am
 
