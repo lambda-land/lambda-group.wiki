@@ -4,8 +4,9 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Jan 23 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-3 | Arnav | Must Read |
-| Jan 9 | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-4 | Ayushi | - |
+| Jan 30 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Christine | Must Read |
+| Jan 23 | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-3 | Arnav | - |
+| Jan 9  | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-4 | Ayushi | - |
 
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
