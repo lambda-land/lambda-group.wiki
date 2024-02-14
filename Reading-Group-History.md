@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Feb 13 | On the Expressive Power of Programming Languages | Science of Computer Programming '91 | Matthias Felleisen | Whole Paper | Ayushi | Must Read |
 | Feb 6 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Whole Paper | - | Must Read |
 | Jan 30 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Christine | Must Read |
 | Jan 23 | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-3 | Arnav | - |
