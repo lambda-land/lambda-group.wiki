@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Feb 28 | Henk: A Typed Intermediate Language | Workshop on Types in Compilation, '97 | Simon Peyton Jones, Erik Meijer | Whole Paper | Christine | Meh |
 | Feb 20 | On the Expressive Power of Programming Languages | Author's version, '91 | Matthias Felleisen | Whole Paper | Arnav | Something Valuable |
 | Feb 13 | On the Expressive Power of Programming Languages | Science of Computer Programming '91 | Matthias Felleisen | Whole Paper | Ayushi | Something Valuable |
 | Feb 6 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Whole Paper | - | Must Read |
