@@ -4,6 +4,8 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | Eric Walkingshaw | PhD Thesis | §3.4-3.5.2 | Iain | - |
+| Mar 5 | The Choice Calculus: A Formal Language of Variation, '13 | - | - | §3.1-3.3.2 | Iain | - |
 | Feb 28 | Henk: A Typed Intermediate Language | Workshop on Types in Compilation, '97 | Simon Peyton Jones, Erik Meijer | Whole Paper | Christine | Meh |
 | Feb 20 | On the Expressive Power of Programming Languages | Author's version, '91 | Matthias Felleisen | Whole Paper | Arnav | Something Valuable |
 | Feb 13 | On the Expressive Power of Programming Languages | Science of Computer Programming '91 | Matthias Felleisen | Whole Paper | Ayushi | Something Valuable |
