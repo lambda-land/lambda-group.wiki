@@ -1,7 +1,7 @@
 ## Lambda Reading Group
-### Winter 2024 Meetings:
+### Spring 2024 Meetings:
 #### When?
-- Tuesdays, 11am - 11:50am
+- Wednesdays, 10am - 10:50am
 
 #### Where?
 - KEC 3057
