@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Apr 3 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | Olaf Chitil | ICFP '01 | §1-3 | Ayushi | - |
 | Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | Eric Walkingshaw | PhD Thesis | §3.4-3.5.2 | Iain | - |
 | Mar 5 | The Choice Calculus: A Formal Language of Variation, '13 | - | - | §3.1-3.3.2 | Iain | - |
 | Feb 28 | Henk: A Typed Intermediate Language | Workshop on Types in Compilation, '97 | Simon Peyton Jones, Erik Meijer | Whole Paper | Christine | Meh |
