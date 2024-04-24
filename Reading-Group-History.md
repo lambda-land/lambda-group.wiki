@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Apr 24 | Finger trees explained anew, and slightly simplified (functional pearl) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
 | Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | Olaf Chitil | ICFP '01 | §3-5 | Arnav | Something Valuable |
 | Apr 3 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | - | - | §1-3 | Ayushi | - |
 | Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | Eric Walkingshaw | PhD Thesis | §3.4-3.5.2 | Iain | - |
