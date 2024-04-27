@@ -4,7 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Apr 24 | Finger trees explained anew, and slightly simplified (functional pearl) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
+| Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
 | Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | Olaf Chitil | ICFP '01 | §3-5 | Arnav | Something Valuable |
 | Apr 3 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | - | - | §1-3 | Ayushi | - |
 | Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | Eric Walkingshaw | PhD Thesis | §3.4-3.5.2 | Iain | - |
@@ -13,7 +13,7 @@
 | Feb 20 | On the Expressive Power of Programming Languages | Author's version, '91 | Matthias Felleisen | Whole Paper | Arnav | Something Valuable |
 | Feb 13 | On the Expressive Power of Programming Languages | Science of Computer Programming '91 | Matthias Felleisen | Whole Paper | Ayushi | Something Valuable |
 | Feb 6 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Whole Paper | - | Must Read |
-| Jan 30 | Call-by-Need Is Clairvoyant Call-by-Value | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Christine | Must Read |
+| Jan 30 | [Call-by-Need Is Clairvoyant Call-by-Value](https://github.com/lambda-land/lambda-group/blob/master/notes/clairvoyant-eval/notes.md) | ICFP '19 | Jennifer Hackett, Graham Hutton | §1-4 | Christine | Must Read |
 | Jan 23 | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-3 | Arnav | - |
 | Jan 9  | Call-by-Need Is Clairvoyant Call-by-Value | - | - | §1-4 | Ayushi | - |
 
