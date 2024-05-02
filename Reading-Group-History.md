@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| May 1 | Live Pattern Matching with Typed Holes | OOPSLA 2023 | Yongwei Yuan, Scott Guest, Eric Griffis, Hannah Potter, David Moon, Cyrus Omar | §1-4 | Zhengzhi | Meh |
 | Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
 | Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | Olaf Chitil | ICFP '01 | §3-5 | Arnav | Something Valuable |
 | Apr 3 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | - | - | §1-3 | Ayushi | - |
