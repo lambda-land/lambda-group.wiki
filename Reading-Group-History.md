@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
 | May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Must Read |
 | May 1 | Live Pattern Matching with Typed Holes | OOPSLA 2023 | Yongwei Yuan, Scott Guest, Eric Griffis, Hannah Potter, David Moon, Cyrus Omar | §1-4 | Zhengzhi | Meh |
 | Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
