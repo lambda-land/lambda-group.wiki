@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| May 29 | The Zipper: Functional Pearl | Journal of Functional Programming '97 | Gérard Huet | Whole Paper | Christine | Must Read |
 | May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
 | May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Must Read |
 | May 1 | Live Pattern Matching with Typed Holes | OOPSLA 2023 | Yongwei Yuan, Scott Guest, Eric Griffis, Hannah Potter, David Moon, Cyrus Omar | §1-4 | Zhengzhi | Meh |
