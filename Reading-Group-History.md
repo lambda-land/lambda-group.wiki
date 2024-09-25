@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Jun 5 | [View patterns](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/view_patterns.html), [Pattern synonyms](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/pattern_synonyms.html) | GHC User's Guide | Ben Gamari | Whole Article | Iain | Something Valuable |
 | May 29 | The Zipper: Functional Pearl | Journal of Functional Programming '97 | Gérard Huet | Whole Paper | Christine | Must Read |
 | May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
 | May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Must Read |
