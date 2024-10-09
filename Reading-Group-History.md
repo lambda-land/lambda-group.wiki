@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 9 | Datalog and Logic Databases | Synthesis Lectures on Data Management | Sergio Greco, Cristian Molinaro | Ch. 1, 2.1, 3.1 | Iain | Something Valuable |
 | Jun 5 | [View patterns](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/view_patterns.html), [Pattern synonyms](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/pattern_synonyms.html) | GHC User's Guide | Ben Gamari | Whole Article | Iain | Something Valuable |
 | May 29 | The Zipper: Functional Pearl | Journal of Functional Programming '97 | Gérard Huet | Whole Paper | Christine | Must Read |
 | May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
@@ -25,7 +26,7 @@
 ### 2023
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Mar 12 | Algebraic Graphs with Class (Functional Pearl) | International Haskell Symposium '17 | Andrey Mokhov | §1-4 | Iain | Something Valuable |
+| Dec 12 | Algebraic Graphs with Class (Functional Pearl) | International Haskell Symposium '17 | Andrey Mokhov | §1-4 | Iain | Something Valuable |
 | Dec 5 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §4-6 | Christine | Must Read
 | Nov 28 | A Taste of Linear Logic | - | - | §1-3 | Nate | -
 | Nov 21 | Can Programming Be Liberated from the von Neumann Style? A Functional Style and Its Algebra of Programs | Communications of the ACM, August 1978 | John Backus | Whole Paper | Arnav | Must Read |
