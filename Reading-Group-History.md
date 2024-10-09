@@ -9,10 +9,10 @@
 | May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
 | May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Must Read |
 | May 1 | Live Pattern Matching with Typed Holes | OOPSLA 2023 | Yongwei Yuan, Scott Guest, Eric Griffis, Hannah Potter, David Moon, Cyrus Omar | §1-4 | Zhengzhi | Meh |
-| Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Koen Claessen | Haskell '20 | Whole paper | Iain | Something Valuable |
-| Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | Olaf Chitil | ICFP '01 | §3-5 | Arnav | Something Valuable |
+| Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Haskell '20 | Koen Claessen | Whole paper | Iain | Something Valuable |
+| Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | ICFP '01 | Olaf Chitil | §3-5 | Arnav | Something Valuable |
 | Apr 3 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | - | - | §1-3 | Ayushi | - |
-| Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | Eric Walkingshaw | PhD Thesis | §3.4-3.5.2 | Iain | - |
+| Mar 12 | The Choice Calculus: A Formal Language of Variation, '13 | PhD Thesis | Eric Walkingshaw | §3.4-3.5.2 | Iain | - |
 | Mar 5 | The Choice Calculus: A Formal Language of Variation, '13 | - | - | §3.1-3.3.2 | Iain | - |
 | Feb 28 | Henk: A Typed Intermediate Language | Workshop on Types in Compilation, '97 | Simon Peyton Jones, Erik Meijer | Whole Paper | Christine | Meh |
 | Feb 20 | On the Expressive Power of Programming Languages | Author's version, '91 | Matthias Felleisen | Whole Paper | Arnav | Something Valuable |
