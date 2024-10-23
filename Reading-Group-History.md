@@ -4,6 +4,8 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 23 | Synthesizing Object-Oriented and Functional Design to Promote Re-Use | ECOOP '98 | Shriram Krishnamurthi, Matthias Felleisen, Daniel P. Friedman | Whole Paper | Ayushi | Meh |
+| Oct 16 | Logic Programming with Prolog | *Programming Language Fundamentals*, 2024 | Martin Erwig | Ch. 8, 8.1, 8.2, 8.3 | Zhengzhi | Something valuable |
 | Oct 9 | Datalog and Logic Databases | Synthesis Lectures on Data Management | Sergio Greco, Cristian Molinaro | Ch. 1, 2.1, 3.1 | Iain | Something Valuable |
 | Jun 5 | [View patterns](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/view_patterns.html), [Pattern synonyms](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/pattern_synonyms.html) | GHC User's Guide | Ben Gamari | Whole Article | Iain | Something Valuable |
 | May 29 | The Zipper: Functional Pearl | Journal of Functional Programming '97 | Gérard Huet | Whole Paper | Christine | Must Read |
