@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 30 | Parsing with Zippers (Functional Pearl) | ICFP '20 | Pierce Darragh, Michael D. Adams | §1-5 | Arnav | Something Valuable |
 | Oct 23 | Synthesizing Object-Oriented and Functional Design to Promote Re-Use | ECOOP '98 | Shriram Krishnamurthi, Matthias Felleisen, Daniel P. Friedman | Whole Paper | Ayushi | Meh |
 | Oct 16 | Logic Programming with Prolog | *Programming Language Fundamentals*, 2024 | Martin Erwig | Ch. 8, 8.1, 8.2, 8.3 | Zhengzhi | Something valuable |
 | Oct 9 | Datalog and Logic Databases | Synthesis Lectures on Data Management | Sergio Greco, Cristian Molinaro | Ch. 1, 2.1, 3.1 | Iain | Something Valuable |
