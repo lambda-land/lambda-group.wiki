@@ -4,6 +4,7 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Nov 13 | How to make *ad-hoc* polymorphism less *ad hoc* | POPL '89 | Philip Wadler, Stephen Blott | Whole Paper | Hangil | Must Read |
 | Nov 6 | Parsing with Zippers (Functional Pearl) | ICFP '20 | Pierce Darragh, Michael D. Adams | §5-9 | Christine | Something Valuable |
 | Oct 30 | Parsing with Zippers (Functional Pearl) | - | - | §1-5 | Arnav | - |
 | Oct 23 | Synthesizing Object-Oriented and Functional Design to Promote Re-Use | ECOOP '98 | Shriram Krishnamurthi, Matthias Felleisen, Daniel P. Friedman | Whole Paper | Ayushi | Meh |
@@ -12,7 +13,7 @@
 | Jun 5 | [View patterns](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/view_patterns.html), [Pattern synonyms](https://ghc.gitlab.haskell.org/ghc/doc/users_guide/exts/pattern_synonyms.html) | GHC User's Guide | Ben Gamari | Whole Article | Iain | Something Valuable |
 | May 29 | The Zipper: Functional Pearl | Journal of Functional Programming '97 | Gérard Huet | Whole Paper | Christine | Must Read |
 | May 22 | Design Patterns for Parser Combinators | Haskell '21 | Jamie Willis, Nicolas Wu |  Whole Paper | Arnav | Something Valuable |
-| May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Must Read |
+| May 15 | A Prettier Printer | *The Fun of Programming* (collection) | Philip Wadler | Whole Paper | Ayushi | Something Valuable |
 | May 1 | Live Pattern Matching with Typed Holes | OOPSLA 2023 | Yongwei Yuan, Scott Guest, Eric Griffis, Hannah Potter, David Moon, Cyrus Omar | §1-4 | Zhengzhi | Meh |
 | Apr 24 | [Finger trees explained anew, and slightly simplified (functional pearl)](https://github.com/lambda-land/lambda-group/blob/master/notes/finger-trees-explained-anew/notes.md) | Haskell '20 | Koen Claessen | Whole paper | Iain | Something Valuable |
 | Apr 10 | Compositional Explanation of Types and Algorithmic Debugging of Type Errors | ICFP '01 | Olaf Chitil | §3-5 | Arnav | Something Valuable |
