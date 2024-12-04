@@ -4,7 +4,8 @@
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Nov 27 | Toward Abstract Interpretation of Program Transformations | Workshop on Meta-Programming Techniques and Reflection, '17 | Sven Keidel, Sebastian Erdweg | Whole Paper | Iain | Meh
+| Dec 4 | [Introduction to Abstract Interpretation](https://github.com/lambda-land/lambda-group/blob/master/notes/introduction-to-abstract-interpretation/notes.md) | Lecture notes, 1995 | Mads Rosendahl | §1 (pp. 2-7) | Iain | - |
+| Nov 27 | Toward Abstract Interpretation of Program Transformations | Workshop on Meta-Programming Techniques and Reflection, '17 | Sven Keidel, Sebastian Erdweg | Whole Paper | Iain | Meh |
 | Nov 13 | How to make *ad-hoc* polymorphism less *ad hoc* | POPL '89 | Philip Wadler, Stephen Blott | Whole Paper | Hangil | Must Read |
 | Nov 6 | Parsing with Zippers (Functional Pearl) | ICFP '20 | Pierce Darragh, Michael D. Adams | §5-9 | Christine | Something Valuable |
 | Oct 30 | Parsing with Zippers (Functional Pearl) | - | - | §1-5 | Arnav | - |
