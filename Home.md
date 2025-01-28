@@ -1,14 +1,13 @@
 ## Lambda Reading Group
-### Fall 2024 Meetings:
+### Winter 2025 Meetings:
 #### When?
-- Wednesdays, 11am - 11:50am
+- Mondays, 4pm - 4:50pm
 
 #### Where?
 - KEC 3057
 
 #### Helpful Links
-- [[2020 2021 Presentation Order and Topics]]
 - [[Reading Group History]]
 - [[Reading Group Email Template]]
 - [[Papers to Read]]
-
+- [[2020 2021 Presentation Order and Topics]]
