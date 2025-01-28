@@ -1,6 +1,11 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
 
+### 2025
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
+| ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Jan 27 | Structural versus Pipeline Composition of Higher-Order Functions (Experience Report) | ICFP 2022 | Elijah Rivera, Shriram Krishnamurthi | Whole Paper | Ayushi | Meh |
+
 ### 2024
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
