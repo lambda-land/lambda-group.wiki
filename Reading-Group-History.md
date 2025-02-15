@@ -4,6 +4,7 @@
 ### 2025
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Feb 10 | Typed Logical Variables in Haskell | Electronic Notes in Theoretical Computer Science, 2001 | Koen Claessen, Peter Ljunglöf | Whole Paper | Something Valuable |
 | Feb 3 | A Suite of Metaprogramming Scenarios | *Software Languages: Syntax, Semantics, and Metaprogramming*, 2018 | Ralf Lämmel | § 5.1.1, 5.2.1, 5.2.2, 5.3.1, 5.4.2 | Arnav | Something Valuable |
 | Jan 27 | Structural versus Pipeline Composition of Higher-Order Functions (Experience Report) | ICFP 2022 | Elijah Rivera, Shriram Krishnamurthi | Whole Paper | Ayushi | Meh |
 
