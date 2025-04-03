@@ -12,3 +12,5 @@ Martin recommends that you be able to answer three questions:
 - Why did you select the paper? (Can be personal interest or relevance to your research)
 - What will others in the reading group get out of it?
 - What prerequisite knowledge is needed for it?
+
+Also, try to ensure the paper can be read within two hours.
