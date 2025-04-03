@@ -2,8 +2,12 @@
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
 
 ### 2025
+
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Apr 3 | Type Variables in Patterns | Haskell '18 | Richard A. Eisenberg, Joachim Breitner, Simon Peyton Jones | Whole Paper | Arnav | Something Valuable |
+| Mar 10 | Existential Types | *Types and Programming Languages*, 2002 | Benjamin C. Pierce | § 24.1, 24.2 | Ayushi | Something Valuable |
+| Mar 3 | Type Reconstruction | *Types and Programming Languages*, 2002 | - | § 22 | Zhengzhi | Something Valuable |
 | Feb 24 | Lazy Functional State Threads | ACM Sigplan Notices, 1994 | John Launchbury, Simon Peyton Jones | Whole Paper | Iain | Something Valuable |
 | Feb 17 | How to Replace Failure by a List of Successes | Functional Programming Languages and Computer Architecture, 1985 | Phillip Wadler | Whole Paper | Hangil | Something Valuable |
 | Feb 10 | Typed Logical Variables in Haskell | Electronic Notes in Theoretical Computer Science, 2001 | Koen Claessen, Peter Ljunglöf | Whole Paper | Christine | Something Valuable |
