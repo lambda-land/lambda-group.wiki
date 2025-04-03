@@ -11,4 +11,4 @@
 - [[Reading Group Email Template]]
 - [[Papers to Read]]
 - [[2020 2021 Presentation Order and Topics]]
-- [[Recommendations for picking a reading group paper]]
+- [[Recommendations for picking a reading group paper|Recommendations-for-picking-a-paper]]
