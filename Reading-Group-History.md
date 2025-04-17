@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Apr 17 | Type Classes with Functional Dependencies | ESOP '00 | Mark P. Jones | Whole Paper | Hangil | Must Read |
 | Apr 10 | Fun with Semirings: A functional pearl on the abuse of linear algebra | ICFP '13 | Stephen Dolan | § 1-7 | Christine | Something Valuable |
 | Apr 3 | Type Variables in Patterns | Haskell '18 | Richard A. Eisenberg, Joachim Breitner, Simon Peyton Jones | Whole Paper | Arnav | Something Valuable |
 | Mar 10 | Existential Types | *Types and Programming Languages*, 2002 | Benjamin C. Pierce | § 24.1, 24.2 | Ayushi | Something Valuable |
