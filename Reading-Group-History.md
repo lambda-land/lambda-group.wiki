@@ -5,7 +5,8 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| May 8 | Deforestation: Transforming programs to eliminate trees | *Theoretical Computer Science*, 1990 | Philip Wadler | Whole Paper | Ayushi | - |
+| May 15 | Improving typeclass relations by being open | Haskell '18 | Guido Martínez, Mauro Jaskelioff, Guido De Luca | Whole Paper | Arnav | Something Valuable |
+| May 8 | Deforestation: Transforming programs to eliminate trees | *Theoretical Computer Science*, 1990 | Philip Wadler | Whole Paper | Ayushi | Something Valuable |
 | Apr 17 | Type Classes with Functional Dependencies | ESOP '00 | Mark P. Jones | Whole Paper | Hangil | Must Read |
 | Apr 10 | Fun with Semirings: A functional pearl on the abuse of linear algebra | ICFP '13 | Stephen Dolan | § 1-7 | Christine | Something Valuable |
 | Apr 3 | Type Variables in Patterns | Haskell '18 | Richard A. Eisenberg, Joachim Breitner, Simon Peyton Jones | Whole Paper | Arnav | Something Valuable |
