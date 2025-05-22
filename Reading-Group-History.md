@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| May 22 | Abstract Syntax Graphs for Domain Specific Languages | PEPM 2013 | Bruno Oliveira, Andres Löh | Whole Paper | Kyle | Must read (§1,2,6) |
 | May 15 | Improving typeclass relations by being open | Haskell '18 | Guido Martínez, Mauro Jaskelioff, Guido De Luca | Whole Paper | Arnav | Something Valuable |
 | May 8 | Deforestation: Transforming programs to eliminate trees | *Theoretical Computer Science*, 1990 | Philip Wadler | Whole Paper | Ayushi | Something Valuable |
 | Apr 17 | Type Classes with Functional Dependencies | ESOP '00 | Mark P. Jones | Whole Paper | Hangil | Must Read |
