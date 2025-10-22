@@ -5,6 +5,8 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 22 | A Theory of Changes for Higher-Order Languages: Incrementalizing λ-Calculi by Static Differentiation | PLDI '14 | Yufei Cai, Paolo G. Giarrusso, Tillmann Rendel, Klaus Ostermann | § 3-4 | Iain | Something Valuable |
+| Oct 15 | A Theory of Changes for Higher-Order Languages: Incrementalizing λ-Calculi by Static Differentiation | - | - | § 1-3 | Iain | - |
 | May 22 | Abstract Syntax Graphs for Domain Specific Languages | PEPM 2013 | Bruno Oliveira, Andres Löh | Whole Paper | Kyle | Must read (§1,2,6) |
 | May 15 | Improving typeclass relations by being open | Haskell '18 | Guido Martínez, Mauro Jaskelioff, Guido De Luca | Whole Paper | Arnav | Something Valuable |
 | May 8 | Deforestation: Transforming programs to eliminate trees | *Theoretical Computer Science*, 1990 | Philip Wadler | Whole Paper | Ayushi | Something Valuable |
