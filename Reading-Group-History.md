@@ -1,6 +1,12 @@
 **See also:** [[Papers to Read]]  
 **Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
 
+### 2026
+
+| Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
+| ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Jan 13 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Introduction, § 3-4, § 6-7 | Hangil | Must Read |
+
 ### 2025
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
