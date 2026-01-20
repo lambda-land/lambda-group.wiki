@@ -5,7 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| Jan 20 | Linear types can change the world! | IFIP 1990 | Phillip Wadler | Whole Paper | Brennon | Something Valuable |
+| Jan 20 | Linear types can change the world! | IFIP 1990 | Phillip Wadler | Introduction, § 1-2, 4 | Brennon | Something Valuable |
 | Jan 13 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Introduction, § 3-4, § 6-7 | Hangil | Must Read |
 
 ### 2025
