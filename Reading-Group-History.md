@@ -5,7 +5,8 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| _Feb 3_ | The Best of Both Worlds: Linear Functional Programming without Compromise | J. Garrett Morris | 2017 | - | Aditya | - |
+| _Feb 17_ | Grokking the Sequent Calculus (Functional Pearl) | David Binder, Marco Tzschentke, Marius Müller, Klaus Ostermann | ICFP 2024 | §1-3 | Christine | - |
+| Feb 10 | The Best of Both Worlds: Linear Functional Programming without Compromise | J. Garrett Morris | 2017 | Introduction, §1-3 | - | Something Valuable |
 | Jan 27 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §1-2, 4 | Zachary | Must Read |
 | Jan 20 | Linear types can change the world! | IFIP 1990 | Phillip Wadler | Introduction, § 1-2, 4 | Brennon | Something Valuable |
 | Jan 13 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Introduction, § 3-4, § 6-7 | Hangil | Must Read |
