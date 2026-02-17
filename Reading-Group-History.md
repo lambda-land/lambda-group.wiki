@@ -1,12 +1,13 @@
 **See also:** [[Papers to Read]]  
-**Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Must Read_
+**Rating System** (one of): _Waste of Time_, _Meh_, _Something Valuable_, _Valuable_, _Must Read_
 
 ### 2026
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| _Feb 17_ | Grokking the Sequent Calculus (Functional Pearl) | David Binder, Marco Tzschentke, Marius Müller, Klaus Ostermann | ICFP 2024 | §1-3 | Christine | - |
-| Feb 10 | The Best of Both Worlds: Linear Functional Programming without Compromise | J. Garrett Morris | 2017 | Introduction, §1-3 | - | Something Valuable |
+| _Feb 24_ | Faking it: Simulating dependent types in Haskell | ICFP 2002 | Conor McBride | - | Kyle | - |
+| Feb 17 | Grokking the Sequent Calculus (Functional Pearl) | ICFP 2024 | David Binder, Marco Tzschentke, Marius Müller, Klaus Ostermann | §1-3 | Christine | Something Valuable |
+| Feb 10 | The Best of Both Worlds: Linear Functional Programming without Compromise | ICFP 2017 | J. Garrett Morris | Introduction, §1-3 | - | Something Valuable |
 | Jan 27 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §1-2, 4 | Zachary | Must Read |
 | Jan 20 | Linear types can change the world! | IFIP 1990 | Phillip Wadler | Introduction, § 1-2, 4 | Brennon | Something Valuable |
 | Jan 13 | Propositions as Types | Communications of the ACM, Volume 58 | Philip Wadler | Introduction, § 3-4, § 6-7 | Hangil | Must Read |
