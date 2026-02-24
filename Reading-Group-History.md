@@ -5,7 +5,8 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
-| _Feb 24_ | Faking it: Simulating dependent types in Haskell | ICFP 2002 | Conor McBride | - | Kyle | - |
+| _Mar 3_ | Live Functional Programming with Typed Holes | POPL 2019 | Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | - | Hangil | - |
+| Feb 24 | Faking it: Simulating dependent types in Haskell | ICFP 2002 | Conor McBride | Whole Paper | Kyle | Something Valuable |
 | Feb 17 | Grokking the Sequent Calculus (Functional Pearl) | ICFP 2024 | David Binder, Marco Tzschentke, Marius Müller, Klaus Ostermann | §1-3 | Christine | Something Valuable |
 | Feb 10 | The Best of Both Worlds: Linear Functional Programming without Compromise | ICFP 2017 | J. Garrett Morris | Introduction, §1-3 | - | Something Valuable |
 | Jan 27 | A Taste of Linear Logic | Lecture Notes in Computer Science | Philip Wadler | §1-2, 4 | Zachary | Must Read |
