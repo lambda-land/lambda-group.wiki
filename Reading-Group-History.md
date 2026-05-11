@@ -11,7 +11,7 @@
 | Apr 20 | Case Study: Imperative Objects | *Types and Programming Languages*, 2002 | Benjamin C. Pierce | §18.9-18.12 | Fei | Something Valuable |
 | Apr 13 | Featherweight Java: A Minimal Core Calculus for Java and GJ | ACM Transactions on Programming Languages and Systems '01 | Atsushi Igarashi, Benjamin C. Pierce, Philip Wadler | §1-2.3, §3-3.2 | Brennon | Something Valuable |
 | Apr 6 | Type Systems | ACM Computing Surveys (CSUR), Volume 28, Issue 1 | Luca Cardelli | §4, §5-6, §8 | Hangil | Something Valuable |
-| Mar 3 | Live Functional Programming with Typed Holes | POPL 2019 | Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | - | Hangil | - |
+| Mar 3 | Live Functional Programming with Typed Holes | POPL 2019 | Cyrus Omar, Ian Voysey, Ravi Chugh, Matthew A. Hammer | - | Hangil | Something Valuable |
 | Feb 24 | Faking it: Simulating dependent types in Haskell | ICFP 2002 | Conor McBride | Whole Paper | Kyle | Something Valuable |
 | Feb 17 | Grokking the Sequent Calculus (Functional Pearl) | ICFP 2024 | David Binder, Marco Tzschentke, Marius Müller, Klaus Ostermann | §1-3 | Christine | Something Valuable |
 | Feb 10 | The Best of Both Worlds: Linear Functional Programming without Compromise | ICFP 2017 | J. Garrett Morris | Introduction, §1-3 | - | Something Valuable |
