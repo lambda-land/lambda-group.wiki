@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Sep 30 | How to Replace Failure by a List of Successes | Functional Programming Languages and Computer Architecture, 1985 | Phillip Wadler | §1-4 up to "Applying functions to values" | Brennon | Something Valuable |
 | June 1 | Explicit Substitutions | POPL '90 | Martín Abadi, Luca Cardelli, Pierre Louis Curien, Jean Jacques Lévy | §1-4 | Kyle | Something Valuable |
 | May 18 | A Theory of Primitive Objects - Untyped and First-Order Systems | TACS '94 | Martín Abadi, Luca Cardelli | §1-3 | Fei | Something Valuable |
 | May 11 | Capsules and Closures | Electronic Notes in Theoretical Computer Science, Vol. 276 | Jean-Baptiste Jeannin | §1-4 | Brennon | Meh |
