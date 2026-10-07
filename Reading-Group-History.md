@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 7 | Haskelite: A Tracing Interpreter Based on a Pattern-Matching Calculus | Haskell 2024 | Pedro Vasconcelos, Rodrigo Marques | §1-3, §6-7 | Hangil | Something Valuable |
 | Sep 30 | How to Replace Failure by a List of Successes | Functional Programming Languages and Computer Architecture, 1985 | Phillip Wadler | §1-4 up to "Applying functions to values" | Brennon | Something Valuable |
 | June 1 | Explicit Substitutions | POPL '90 | Martín Abadi, Luca Cardelli, Pierre Louis Curien, Jean Jacques Lévy | §1-4 | Kyle | Something Valuable |
 | May 18 | A Theory of Primitive Objects - Untyped and First-Order Systems | TACS '94 | Martín Abadi, Luca Cardelli | §1-3 | Fei | Something Valuable |
