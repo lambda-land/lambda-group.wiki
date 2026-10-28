@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Oct 28 | Imperative Functional Programming | POPL '93 | Simon Peyton Jones, Philip Wadler | Whole Paper | Christine | Something Valuable |
 | Oct 21 | Pattern Synonyms | Haskell '16 | Matthew Pickering, Gergő Érdi, Simon Peyton Jones, Richard A. Eisenberg | §1-7 | Oscar | Something Valuable |
 | Oct 14 | Comprehending Monads | Mathematical Structures in Computer Science, 1990 | Philip Wadler | §1-4 | Kyle | Must Read |
 | Oct 7 | Haskelite: A Tracing Interpreter Based on a Pattern-Matching Calculus | Haskell 2024 | Pedro Vasconcelos, Rodrigo Marques | §1-3, §6-7 | Hangil | Something Valuable |
