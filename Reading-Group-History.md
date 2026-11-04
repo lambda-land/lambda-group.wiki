@@ -5,6 +5,7 @@
 
 | Date | Title | Journal/Conference | Authors | Selection | Leader | Rating |
 | ---- | ----- | ------------------ | ------- | --------- | ------ | ------ |
+| Nov 4 | Theorems for free! | Functional Programming Languages and Computer Architecture, 1989 | Philip Wadler | Whole Paper | Brennon | Something Valuable |
 | Oct 28 | Imperative Functional Programming | POPL '93 | Simon Peyton Jones, Philip Wadler | Whole Paper | Christine | Something Valuable |
 | Oct 21 | Pattern Synonyms | Haskell '16 | Matthew Pickering, Gergő Érdi, Simon Peyton Jones, Richard A. Eisenberg | §1-7 | Oscar | Something Valuable |
 | Oct 14 | Comprehending Monads | Mathematical Structures in Computer Science, 1990 | Philip Wadler | §1-4 | Kyle | Must Read |
